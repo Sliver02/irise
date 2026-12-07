@@ -1,5 +1,6 @@
 @use "variables";
 @use "utils";
+@use "mediaQueries" as mq;
 
 h1,
 h2,
@@ -18,20 +19,47 @@ h4 {
 	}
 }
 
+// One responsive scale for every heading on the site: components pick the
+// level (h1–h4), never their own font-size. A fixed size instead? Add a
+// .text--h-* class: it beats these tag rules.
 h1 {
-	@include utils.toRem(font-size, variables.$font-h-xxl);
+	@include utils.toRem(font-size, variables.$font-h-lg);
+
+	@include mq.media("md") {
+		@include utils.toRem(font-size, variables.$font-h-xl);
+	}
+
+	@include mq.media("lg") {
+		@include utils.toRem(font-size, variables.$font-h-xxl);
+	}
 }
 
 h2 {
-	@include utils.toRem(font-size, variables.$font-h-xl);
+	@include utils.toRem(font-size, variables.$font-h-md);
+
+	@include mq.media("md") {
+		@include utils.toRem(font-size, variables.$font-h-lg);
+	}
+
+	@include mq.media("lg") {
+		@include utils.toRem(font-size, variables.$font-h-xl);
+	}
 }
 
 h3 {
-	@include utils.toRem(font-size, variables.$font-h-lg);
+	@include utils.toRem(font-size, variables.$font-h-sm);
+
+	@include mq.media("md") {
+		@include utils.toRem(font-size, variables.$font-h-md);
+	}
 }
 
 h4 {
-	@include utils.toRem(font-size, variables.$font-h-md);
+	@include utils.toRem(font-size, variables.$font-h-xs);
+
+	@include mq.media("md") {
+		@include utils.toRem(font-size, variables.$font-h-sm);
+	}
 }
 
 p {
@@ -122,8 +150,39 @@ p {
 		font-weight: 700;
 	}
 
+	&--semibold {
+		font-weight: 600;
+	}
+
 	&--italic {
 		font-style: italic;
+	}
+
+	// Heading typeface on a non-heading element (wordmarks, display numbers).
+	&--font-heading {
+		font-family: var(--font-heading);
+	}
+
+	// Uppercase labels (table headers, wordmarks, …): one tracking value site-wide.
+	&--uppercase {
+		letter-spacing: 0.06em;
+		text-transform: uppercase;
+	}
+
+	// Semantic text colours. Surface colours (inverse, tag text) are set once by
+	// the surface, not per text element.
+	&--color {
+		&-primary {
+			color: var(--color-primary);
+		}
+
+		&-secondary {
+			color: var(--color-text-secondary);
+		}
+
+		&-brand {
+			color: var(--color-text-brand);
+		}
 	}
 
 	&--line-height {
@@ -142,9 +201,15 @@ p {
 }
 
 // Small uppercase label that sits above a heading ("Inaugurazione", "Newsletter").
+// Colour comes from the surface or a .text--color-* class.
 .text--eyebrow {
+	font-family: var(--font-body);
 	@include utils.toRem(font-size, variables.$font-sm);
 	font-weight: 600;
 	letter-spacing: 0.2em;
 	text-transform: uppercase;
+
+	+ :is(h1, h2, h3, h4) {
+		margin-top: 0.75rem;
+	}
 }

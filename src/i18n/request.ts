@@ -11,7 +11,7 @@ export default getRequestConfig(async ({ requestLocale }) => {
 	return {
 		locale,
 		messages: (await import(`@public/messages/${locale}.json`)).default,
-		// Dates (e.g. the inauguration) are formatted in the studio's time zone, not the server's.
+		// Dates are formatted in the studio's time zone, not the server's.
 		timeZone: "Europe/Rome",
 	};
 });

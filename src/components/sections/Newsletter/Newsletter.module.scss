@@ -1,6 +1,4 @@
 @use "../../../designSystem/mediaQueries" as mq;
-@use "../../../designSystem/utils";
-@use "../../../designSystem/variables";
 
 .newsletter {
 	margin: 0;
@@ -17,36 +15,20 @@
 	text-align: center;
 }
 
-.eyebrow {
-	composes: text--eyebrow from global;
-	color: var(--color-primary);
-}
-
-.title {
-	margin-top: 0.75rem;
-	@include utils.toRem(font-size, variables.$font-h-md);
-
-	@include mq.media("md") {
-		@include utils.toRem(font-size, variables.$font-h-lg);
-	}
-
-	@include mq.media("lg") {
-		@include utils.toRem(font-size, variables.$font-h-xl);
-	}
-}
-
 .description {
 	margin-top: 1rem;
-	color: var(--color-text-secondary);
 }
 
 .form {
-	display: flex;
-	flex-direction: column;
-	gap: 0.75rem;
 	width: 100%;
 	margin-top: 2rem;
 	text-align: left;
+}
+
+.fields {
+	display: flex;
+	flex-direction: column;
+	gap: 0.75rem;
 
 	@include mq.media("sm") {
 		flex-direction: row;
@@ -60,10 +42,27 @@
 	min-height: 3.375rem;
 }
 
+.checkbox {
+	align-items: flex-start;
+	margin-top: 1rem;
+
+	// Keep the box aligned with the first line of a multi-line label.
+	> :first-child {
+		margin-top: 0.15rem;
+	}
+}
+
+.privacyLink {
+	text-decoration: underline;
+}
+
+.error {
+	margin-top: 0.5rem;
+	color: var(--color-error);
+}
+
 .consent {
 	margin-top: 1rem;
-	@include utils.toRem(font-size, variables.$font-sm);
-	color: var(--color-text-secondary);
 }
 
 .alert {

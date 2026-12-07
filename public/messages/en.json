@@ -4,34 +4,138 @@
 		"lead": "A place to feel welcome,\nto move and to take care of yourself.",
 		"subtitle": "Different experiences to discover and enjoy according to your own needs, at your own pace.",
 		"cta": "Join the newsletter",
-		"date": "Opening day · {date}",
 		"imageAlt": "A woman draws a heart on the misted window, facing the snowy mountains",
-		"language": "Language"
+		"language": "Language",
+		"timetable": "Weekly timetable"
 	},
-	"inauguration": {
-		"eyebrow": "Opening day",
-		"title": "See you on {date}",
-		"body": "Come and get to know Irise: the space, the people and the activities that will fill it all year round.",
-		"time": "We're there from 4 pm",
-		"dayLabel": "Irise opening day"
+	"timetable": {
+		"eyebrow": "Timetable",
+		"title": "The weekly timetable",
+		"body": "Every week's classes, Monday to Saturday. Each colour is a teacher.",
+		"legendLabel": "Show the classes of",
+		"teachers": {
+			"events": "Events"
+		},
+		"notes": {
+			"limited": "Course with a minimum number of participants, running for a set period",
+			"monthly": "Monthly",
+			"seasonal": "Seasonal"
+		},
+		"activities": {
+			"ashtanga": {
+				"title": "Yoga",
+				"tagline": "Ashtanga"
+			},
+			"slowFlow": {
+				"title": "Yoga",
+				"tagline": "Slow flow"
+			},
+			"vinyasa": {
+				"title": "Yoga",
+				"tagline": "Vinyasa"
+			},
+			"funzionale": {
+				"title": "Yoga",
+				"tagline": "Functional"
+			},
+			"flow": {
+				"title": "Yoga",
+				"tagline": "Flow"
+			},
+			"balance": {
+				"title": "Yoga",
+				"tagline": "Balance"
+			},
+			"nidra": {
+				"title": "Yoga",
+				"tagline": "Nidra"
+			},
+			"yinYoga": {
+				"title": "Yoga",
+				"tagline": "Yin"
+			},
+			"bimbi": {
+				"title": "Kids yoga"
+			},
+			"daZero": {
+				"title": "Beginners' yoga"
+			},
+			"pilates": {
+				"title": "Pilates"
+			},
+			"posturale": {
+				"title": "Postural training"
+			},
+			"meditazione": {
+				"title": "Meditation"
+			},
+			"workshop": {
+				"title": "Workshop"
+			},
+			"yogaInPiazza": {
+				"title": "Yoga",
+				"tagline": "in the square"
+			}
+		}
 	},
 	"newsletter": {
 		"eyebrow": "Newsletter",
-		"title": "Stay in touch",
-		"description": "An occasional email with the activity calendar, new workshops and the opening-day details.",
+		"title": "Subscribe to our newsletter",
+		"description": "Leave your email and get the Irise newsletter: the activity calendar, new classes and upcoming workshops. An occasional email, no spam.",
 		"email": "Your email",
 		"submit": "Subscribe",
 		"loading": "Sending…",
-		"consent": "By subscribing you agree to receive our emails. You can unsubscribe at any time.",
+		"consent": "I have read the privacy policy and agree to the processing of my email address to receive the Irise newsletter.",
+		"consentLabel": "I have read the <link>privacy policy</link> and agree to the processing of my email address to receive the Irise newsletter.",
+		"consentRequired": "To subscribe you need to accept the privacy policy",
+		"unsubscribeNote": "You can unsubscribe at any time with the link at the bottom of every email.",
 		"success": "Almost done! We've sent you an email: open it to confirm your subscription.",
 		"error": "Something went wrong. Please try again shortly.",
 		"invalidEmail": "Enter a valid email address"
+	},
+	"privacy": {
+		"eyebrow": "Privacy",
+		"title": "Privacy policy",
+		"intro": "This policy explains how we handle the data you give us when you subscribe to the Irise newsletter, under Articles 13 and 14 of Regulation (EU) 2016/679 (GDPR).",
+		"updated": "Last updated: 7 December 2026",
+		"sections": {
+			"controller": {
+				"title": "Data controller",
+				"body": "The data controller is Irise, represented by Sarah Maria Ursula Pompanin. For any question about your data, write to <email>smup.yoga@gmail.com</email>."
+			},
+			"data": {
+				"title": "What we collect",
+				"body": "Your email address, the site language when you subscribed, the consent text you accepted, and the dates you subscribed, confirmed and, if you do, unsubscribed. We collect nothing else and use no profiling cookies."
+			},
+			"purpose": {
+				"title": "Why we use it",
+				"body": "Only to send you the Irise newsletter: the activity calendar, new classes, workshops and events at the space. We don't sell or share your data with third parties or use it for anything else."
+			},
+			"legalBasis": {
+				"title": "Legal basis",
+				"body": "Your consent (Article 6(1)(a) GDPR), which you give by ticking the box on the form and confirm with the link we email you. Giving your data is optional, but without an email address we can't send you the newsletter."
+			},
+			"processors": {
+				"title": "Where it is stored",
+				"body": "The subscriber list is kept in a Google Sheets spreadsheet and emails are sent from a Gmail account, so your data is also processed by Google, acting as data processor, which may store it on servers outside the European Union under the safeguards the GDPR requires (standard contractual clauses). For some confirmation emails we may use the EmailJS service."
+			},
+			"retention": {
+				"title": "How long we keep it",
+				"body": "For as long as you stay subscribed. When you unsubscribe we stop writing to you straight away; we keep a record of the unsubscription only to show we respected it. Subscriptions never confirmed are deleted within 30 days."
+			},
+			"rights": {
+				"title": "Your rights",
+				"body": "At any time you can ask us to access, correct or delete your data, restrict its processing or receive it in a portable format, and you can withdraw your consent with no consequences: use the \"Unsubscribe\" link at the bottom of every email, or write to <email>smup.yoga@gmail.com</email>. You also have the right to lodge a complaint with the Italian data protection authority, the Garante per la protezione dei dati personali (www.garanteprivacy.it)."
+			}
+		},
+		"backHome": "Back to home"
 	},
 	"footer": {
 		"tagline": "Yoga, Pilates, meditation, Ayurvedic treatments and workshops.",
 		"contacts": "Contacts",
 		"copyright": "All rights reserved",
-		"credits": "Website by"
+		"credits": "Website by",
+		"privacy": "Privacy policy"
 	},
 	"notFound": {
 		"title": "Page not found",

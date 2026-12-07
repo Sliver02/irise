@@ -51,7 +51,7 @@ export default async function LocaleLayout({
 			</head>
 			<body>
 				<NextIntlClientProvider messages={messages}>
-					{/* anchors: in-page links (#newsletter, #inauguration) glide via Lenis. */}
+					{/* anchors: in-page links (#newsletter, #timetable) glide via Lenis. */}
 					<SmoothScroll options={{ anchors: true }}>
 						<main>{children}</main>
 						<Footer />

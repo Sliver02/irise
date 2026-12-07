@@ -12,7 +12,7 @@ export const SITE_NAME = "Irise";
 export const OG_LOCALE: Record<Locale, string> = { en: "en_US", it: "it_IT" };
 
 /** Routes that are real pages (anchors, mailto:, tel: and external URLs are excluded). */
-export type PageRoute = RouteEnum.HOME;
+export type PageRoute = RouteEnum.HOME | RouteEnum.PRIVACY;
 
 // Every page route needs copy in every locale. TypeScript fails the build when one is missing.
 // Titles ≤ ~50 chars (SITE_NAME is appended), descriptions ≤ ~160, images under 5 MB.
@@ -22,12 +22,23 @@ export const pages: Record<PageRoute, Page> = {
 		it: {
 			title: "Irise | Yoga, pilates e meditazione",
 			description:
-				"Yoga, pilates, meditazione, trattamenti ayurveda e workshop a Pieve di Cadore, con Sarah Pompanin e Barbara Dall’Ò. Inaugurazione sabato 5 dicembre alle 16.",
+				"Yoga, pilates, meditazione, trattamenti ayurveda e workshop a Pieve di Cadore, con Sarah Pompanin e Barbara Dall’Ò. Iscriviti alla newsletter per il calendario.",
 		},
 		en: {
 			title: "Irise | Yoga, Pilates and meditation",
 			description:
-				"Yoga, Pilates, meditation, Ayurvedic treatments and workshops in Pieve di Cadore, with Sarah Pompanin and Barbara Dall’Ò. Opening Saturday 5 December, 4 pm.",
+				"Yoga, Pilates, meditation, Ayurvedic treatments and workshops in Pieve di Cadore, with Sarah Pompanin and Barbara Dall’Ò. Subscribe for the activity calendar.",
+		},
+	},
+	[RouteEnum.PRIVACY]: {
+		image: "og.jpg",
+		it: {
+			title: "Informativa privacy",
+			description: "Come Irise tratta i dati personali degli iscritti alla newsletter.",
+		},
+		en: {
+			title: "Privacy policy",
+			description: "How Irise handles the personal data of newsletter subscribers.",
 		},
 	},
 };

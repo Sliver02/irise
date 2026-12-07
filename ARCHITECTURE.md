@@ -52,9 +52,21 @@ Utility mixins:
 - `@include mq.media("md")` — `min-width` breakpoint guard (`xs sm md lg xl xxl`)
 - `@include utils.toRem(font-size, variables.$font-lg)` — px → rem conversion
 
-Global text utility classes (applied as plain class strings, not module refs):
+Global tag defaults (`text.scss`): `h1`–`h4` carry one **responsive** size scale (e.g. `h2`
+is `h-md` → `h-lg` at `md` → `h-xl` at `lg`), the heading font and line-height; `p` carries
+the body size and line-height. Pick the heading level and the size follows.
 
-- `.text--h-xl`, `.text--p-lg`, `.text--align-center`, `.text--strong`, etc.
+Global text utility classes (applied as plain class strings, not module refs; a utility beats
+a tag default):
+
+- Size: `.text--h-{xs…xxl}`, `.text--p-{xs…xxl}` — fixed steps of the `variables.scss` scale
+- Weight / style: `.text--strong` (700), `.text--semibold` (600), `.text--italic`
+- Case: `.text--uppercase` — uppercase + the one site-wide tracking value
+- Family: `.text--font-heading` — heading typeface on a non-heading element
+- Colour: `.text--color-primary`, `.text--color-secondary`, `.text--color-brand`
+- Line height: `.text--line-height-{normal,relaxed,loose}`; alignment: `.text--align-*`
+- `.text--eyebrow` — small uppercase label above a heading; spaces the heading after it
+- `.srOnly` — visually hidden, still read by screen readers
 - `.onlyMobile` / `.onlyDesktop` — responsive show/hide at `md` breakpoint
 
 ### Conventions
@@ -73,16 +85,35 @@ Global text utility classes (applied as plain class strings, not module refs):
 }
 ```
 
-**Consume design system values via `@use`, not inline literals.** Before writing a custom `font-size`, `color`, or breakpoint, check whether a DS variable, mixin, or utility class already covers it:
+**Typography lives in the design system, never in a component stylesheet.** A
+`*.module.scss` must not set `font-size`, `font-family`, `font-weight`, `letter-spacing`,
+`text-transform` or a text `color` that a tag default or a `.text--*` utility already
+provides — not even "the same value again". Every local copy is a place where the rule can
+drift component by component (one section title at 48px, the next at 64px). Instead:
 
-```scss
-@use "../../../designSystem/utils";
-@use "../../../designSystem/variables";
+- Headings: use the right level (`h1`–`h4`) with **no** size class; the global scale is responsive.
+- Other text: put utilities on the element — `className={classNames(styles.body, "text--p-lg text--color-secondary")}`.
+- Module classes keep only layout and component-specific visuals (margin, max-width, grid,
+  position, backgrounds, borders, transitions).
+- A style missing from the DS (a new size step, weight or colour role) is added to
+  `text.scss` / `variables.scss` once, then used as a utility — never defined locally.
+- Never `composes: text--… from global` plus overrides: apply the utility class in the markup.
 
-.title {
-	@include utils.toRem(font-size, variables.$font-h-sm); // not font-size: 2rem
-}
+```tsx
+// wrong — re-declares what the DS already defines
+.title { margin-top: 0.75rem; @include utils.toRem(font-size, variables.$font-h-md); }
+<h2 className={styles.title}>…</h2>
+
+// correct
+<p className="text--eyebrow text--color-primary">…</p>
+<h2>…</h2>
 ```
+
+The only accepted exception is fluid sizing that has to fit the viewport (the hero's
+`clamp()` copy) — comment why at the declaration.
+
+Breakpoints and spacing still come from DS mixins (`mq.media`, `utils.toRem`), not inline
+literals.
 
 For colors, always reference semantic tokens (`var(--color-text)`, `var(--color-primary)`) — never palette primitives (`var(--palette-neutral-900)`) or raw hex values.
 

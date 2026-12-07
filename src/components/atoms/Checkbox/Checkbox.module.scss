@@ -2,8 +2,6 @@
 	display: inline-flex;
 	align-items: center;
 	gap: 0.5rem;
-	cursor: pointer;
-	user-select: none;
 }
 
 .root {
@@ -12,6 +10,7 @@
 	flex-shrink: 0;
 	border: 2px solid var(--color-border);
 	border-radius: 0.2rem;
+	cursor: pointer;
 	background-color: var(--color-bg-raised);
 	transition:
 		border-color 0.15s ease,

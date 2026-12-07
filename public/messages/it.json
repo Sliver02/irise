@@ -4,34 +4,138 @@
 		"lead": "Un luogo in cui sentirsi accolti,\nmuoversi e prendersi cura di sé.",
 		"subtitle": "Esperienze diverse, da scoprire e vivere secondo le proprie esigenze, con i propri tempi.",
 		"cta": "Iscriviti alla newsletter",
-		"date": "Inaugurazione · {date}",
 		"imageAlt": "Una ragazza disegna un cuore sul vetro appannato, davanti alle montagne innevate",
-		"language": "Lingua"
+		"language": "Lingua",
+		"timetable": "Orari settimanali"
 	},
-	"inauguration": {
-		"eyebrow": "Inaugurazione",
-		"title": "Ci vediamo {date}",
-		"body": "Vieni a conoscere Irise: lo spazio, le persone e le attività che lo animeranno tutto l'anno.",
-		"time": "Ci trovate dalle 16:00",
-		"dayLabel": "inaugurazione di Irise"
+	"timetable": {
+		"eyebrow": "Orari",
+		"title": "Il calendario settimanale",
+		"body": "Le lezioni di ogni settimana, dal lunedì al sabato. Ogni colore è un insegnante.",
+		"legendLabel": "Mostra le lezioni di",
+		"teachers": {
+			"events": "Eventi"
+		},
+		"notes": {
+			"limited": "Corso a numero minimo di partecipanti, per un periodo definito",
+			"monthly": "Mensile",
+			"seasonal": "Stagionale"
+		},
+		"activities": {
+			"ashtanga": {
+				"title": "Yoga",
+				"tagline": "Ashtanga"
+			},
+			"slowFlow": {
+				"title": "Yoga",
+				"tagline": "Slow flow"
+			},
+			"vinyasa": {
+				"title": "Yoga",
+				"tagline": "Vinyasa"
+			},
+			"funzionale": {
+				"title": "Yoga",
+				"tagline": "Funzionale"
+			},
+			"flow": {
+				"title": "Yoga",
+				"tagline": "Flow"
+			},
+			"balance": {
+				"title": "Yoga",
+				"tagline": "Balance"
+			},
+			"nidra": {
+				"title": "Yoga",
+				"tagline": "Nidra"
+			},
+			"yinYoga": {
+				"title": "Yoga",
+				"tagline": "Yin"
+			},
+			"bimbi": {
+				"title": "Yoga bimbi"
+			},
+			"daZero": {
+				"title": "Yoga da zero"
+			},
+			"pilates": {
+				"title": "Pilates"
+			},
+			"posturale": {
+				"title": "Ginnastica posturale"
+			},
+			"meditazione": {
+				"title": "Meditazione"
+			},
+			"workshop": {
+				"title": "Workshop"
+			},
+			"yogaInPiazza": {
+				"title": "Yoga",
+				"tagline": "in piazza"
+			}
+		}
 	},
 	"newsletter": {
 		"eyebrow": "Newsletter",
-		"title": "Resta in contatto",
-		"description": "Una mail ogni tanto con il calendario delle attività, i nuovi workshop e i dettagli dell'inaugurazione.",
+		"title": "Iscriviti alla newsletter",
+		"description": "Lascia la tua email e ricevi la newsletter di Irise: il calendario delle attività, i nuovi corsi e i workshop in arrivo. Una mail ogni tanto, niente spam.",
 		"email": "La tua email",
 		"submit": "Iscriviti",
 		"loading": "Invio…",
-		"consent": "Iscrivendoti accetti di ricevere le nostre email. Puoi cancellarti in qualsiasi momento.",
+		"consent": "Ho letto l'informativa privacy e acconsento al trattamento della mia email per ricevere la newsletter di Irise.",
+		"consentLabel": "Ho letto l’<link>informativa privacy</link> e acconsento al trattamento della mia email per ricevere la newsletter di Irise.",
+		"consentRequired": "Per iscriverti devi accettare l'informativa privacy",
+		"unsubscribeNote": "Puoi cancellarti in qualsiasi momento con il link in fondo a ogni email.",
 		"success": "Quasi fatto! Ti abbiamo mandato un'email in inglese: clicca «Confirm your email» per confermare l'iscrizione.",
 		"error": "Qualcosa non ha funzionato. Riprova tra poco.",
 		"invalidEmail": "Inserisci un indirizzo email valido"
+	},
+	"privacy": {
+		"eyebrow": "Privacy",
+		"title": "Informativa sul trattamento dei dati personali",
+		"intro": "Questa informativa spiega come trattiamo i dati che ci lasci iscrivendoti alla newsletter di Irise, ai sensi degli articoli 13 e 14 del Regolamento (UE) 2016/679 (GDPR).",
+		"updated": "Ultimo aggiornamento: 7 dicembre 2026",
+		"sections": {
+			"controller": {
+				"title": "Titolare del trattamento",
+				"body": "Il titolare del trattamento è Irise, nella persona di Sarah Maria Ursula Pompanin. Per qualsiasi domanda sui tuoi dati scrivi a <email>smup.yoga@gmail.com</email>."
+			},
+			"data": {
+				"title": "Quali dati raccogliamo",
+				"body": "Il tuo indirizzo email, la lingua del sito al momento dell'iscrizione, il testo del consenso che hai accettato e le date di iscrizione, conferma ed eventuale cancellazione. Non raccogliamo altri dati e non usiamo cookie di profilazione."
+			},
+			"purpose": {
+				"title": "Perché li usiamo",
+				"body": "Solo per inviarti la newsletter di Irise: il calendario delle attività, i nuovi corsi, i workshop e gli eventi dello spazio. Non vendiamo né cediamo i tuoi dati a terzi e non li usiamo per altri scopi."
+			},
+			"legalBasis": {
+				"title": "Base giuridica",
+				"body": "Il tuo consenso (art. 6, par. 1, lett. a del GDPR), che dai spuntando la casella del modulo e confermi con il link che ti inviamo via email. Fornire i dati è facoltativo, ma senza l'email non possiamo mandarti la newsletter."
+			},
+			"processors": {
+				"title": "Dove sono conservati",
+				"body": "L'elenco degli iscritti è salvato in un foglio Google Sheets e le email partono da un account Gmail: i dati sono quindi trattati anche da Google, che agisce come responsabile del trattamento e può conservarli su server fuori dall'Unione Europea, con le garanzie previste dal GDPR (clausole contrattuali standard). Per alcune email di conferma possiamo usare il servizio EmailJS."
+			},
+			"retention": {
+				"title": "Per quanto tempo",
+				"body": "Finché resti iscritto. Se annulli l'iscrizione smettiamo subito di scriverti; teniamo traccia della cancellazione solo per dimostrare di averla rispettata. Le iscrizioni mai confermate vengono cancellate entro 30 giorni."
+			},
+			"rights": {
+				"title": "I tuoi diritti",
+				"body": "Puoi chiederci in qualsiasi momento di accedere ai tuoi dati, correggerli, cancellarli, limitarne il trattamento o riceverli in formato portabile, e puoi revocare il consenso senza conseguenze: basta il link «Annulla l'iscrizione» in fondo a ogni email, oppure una mail a <email>smup.yoga@gmail.com</email>. Hai anche il diritto di presentare reclamo al Garante per la protezione dei dati personali (www.garanteprivacy.it)."
+			}
+		},
+		"backHome": "Torna alla home"
 	},
 	"footer": {
 		"tagline": "Yoga, pilates, meditazione, trattamenti ayurveda e workshop.",
 		"contacts": "Contatti",
 		"copyright": "Tutti i diritti riservati",
-		"credits": "Sito di"
+		"credits": "Sito di",
+		"privacy": "Privacy"
 	},
 	"notFound": {
 		"title": "Pagina non trovata",
