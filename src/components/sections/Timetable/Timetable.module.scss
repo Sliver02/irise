@@ -50,6 +50,8 @@
 // Follows the screen width; whatever doesn't fit scrolls sideways.
 .scroller {
 	--time-col: 3.75rem;
+	// Room around each class block inside its cell.
+	--cell-pad: 0.5rem;
 	container-type: inline-size;
 	overflow-x: auto;
 	overscroll-behavior-x: contain;
@@ -103,7 +105,7 @@
 }
 
 .day {
-	padding: 1rem 0.25rem 0.5rem;
+	padding: 1rem var(--cell-pad) 0.5rem;
 	vertical-align: bottom;
 	scroll-snap-align: start;
 
@@ -127,7 +129,7 @@
 }
 
 .cell {
-	padding: 0.25rem;
+	padding: var(--cell-pad);
 	vertical-align: middle;
 }
 
@@ -140,8 +142,8 @@
 	justify-content: center;
 	gap: 0.125rem;
 	// Row height minus the cell's padding.
-	min-height: calc(var(--row-h) - 0.5rem);
-	padding: 0.25rem 0.375rem;
+	min-height: calc(var(--row-h) - 2 * var(--cell-pad));
+	padding: 0.125rem 0.25rem;
 	border-radius: 0.625rem;
 	background-color: var(--tag);
 	color: var(--color-tag-text);
@@ -162,7 +164,7 @@
 	@include mq.media("lg") {
 		flex-flow: row wrap;
 		gap: 0 0.3em;
-		padding: 0.25rem 0.5rem;
+		padding: 0.125rem 0.375rem;
 	}
 }
 
