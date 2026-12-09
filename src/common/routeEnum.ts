@@ -1,7 +1,8 @@
 export enum RouteEnum {
 	HOME = "/",
-	INAUGURATION = "#inauguration",
+	TIMETABLE = "#timetable",
 	NEWSLETTER = "#newsletter",
+	PRIVACY = "/privacy",
 
 	IRISE_EMAIL = "mailto:info@spazioirise.com", // ImprovMX forwards it to smup.yoga@gmail.com
 	IRISE_INSTAGRAM = "https://www.instagram.com/spazio_irise/",

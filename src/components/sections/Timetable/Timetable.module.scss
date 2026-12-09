@@ -1,0 +1,296 @@
+@use "../../../designSystem/mediaQueries" as mq;
+
+.timetable {
+	margin: 0;
+	padding: clamp(4rem, 12vw, 8rem) 0;
+	background-color: var(--color-bg-sunken);
+}
+
+.inner {
+	// Desktop: the whole week fits one screen. Rows share the viewport height
+	// left under the fixed header (72px) and the day headings; --rows (number
+	// of time slots) is set inline from the timetable data.
+	--row-h: 4.5rem;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+
+	@include mq.media("md") {
+		--row-h: clamp(2.75rem, (100svh - 72px - 4rem) / var(--rows), 4.5rem);
+	}
+
+	// Wide screens: each class sits on one line, so rows can be lower.
+	@include mq.media("lg") {
+		--row-h: clamp(2.5rem, (100svh - 72px - 3.5rem) / var(--rows), 3.75rem);
+	}
+}
+
+.body {
+	max-width: 36rem;
+	margin-top: 1rem;
+}
+
+.reveal {
+	// Width follows the table's height (rows + day headings) at 16:9, so the
+	// week keeps the screen's proportions instead of stretching to the container.
+	width: min(100%, (var(--rows) * var(--row-h) + 3.5rem) * 16 / 9);
+	min-width: 0;
+	margin-top: 3rem;
+}
+
+.card {
+	--card-padding-x: 0;
+	--card-padding-y: 0;
+	border-radius: 1.5rem;
+	overflow: hidden;
+}
+
+// ─── Table ──────────────────────────────────────────────────────────────────
+// Follows the screen width; whatever doesn't fit scrolls sideways.
+.scroller {
+	--time-col: 3.75rem;
+	// Room around each class block inside its cell.
+	--cell-pad: 0.5rem;
+	container-type: inline-size;
+	overflow-x: auto;
+	overscroll-behavior-x: contain;
+	scroll-padding-left: var(--time-col);
+	scroll-snap-type: x proximity;
+
+	// Phones: one day almost fills the screen, the next one peeks in.
+	@include mq.media("md", "max") {
+		scroll-snap-type: x mandatory;
+	}
+}
+
+// Auto layout: days share the width equally, but never shrink below their
+// longest word — only then does the table outgrow the card and scroll.
+.table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.timeCol {
+	width: var(--time-col);
+}
+
+.dayCol {
+	// --share (100% / number of days) is set inline from the timetable data.
+	width: var(--share);
+
+	// Phones: one day almost fills the screen, the next one peeks in.
+	@include mq.media("md", "max") {
+		width: calc(100cqi - var(--time-col) - 2.5rem);
+	}
+}
+
+.corner,
+.time {
+	position: sticky;
+	left: 0;
+	z-index: 1;
+	width: var(--time-col);
+	// Opaque, so classes scrolling underneath stay hidden.
+	background-color: var(--color-bg-raised);
+}
+
+.time {
+	padding: 0 0.5rem;
+	font-variant-numeric: tabular-nums;
+	text-align: center;
+	vertical-align: middle;
+	// Edge between the pinned column and what scrolls under it.
+	box-shadow: inset -1px 0 0 color-mix(in srgb, var(--color-border) 35%, transparent);
+}
+
+.day {
+	padding: 1rem var(--cell-pad) 0.5rem;
+	vertical-align: bottom;
+	scroll-snap-align: start;
+
+	@include mq.media("lg") {
+		padding-top: 0.75rem;
+	}
+}
+
+.abbr {
+	text-decoration: none;
+}
+
+.shaded {
+	// Alternate day columns, as on the flyer: Lino stripes on the raised card.
+	// Lino warmed with a touch of Cotto, so the stripes read clearly against the card.
+	background-color: color-mix(in srgb, var(--color-accent) 14%, var(--color-bg));
+}
+
+.row {
+	border-top: 1px solid color-mix(in srgb, var(--color-border) 45%, transparent);
+}
+
+.cell {
+	padding: var(--cell-pad);
+	vertical-align: middle;
+}
+
+// ─── Class block ────────────────────────────────────────────────────────────
+.class {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 0.125rem;
+	// Row height minus the cell's padding.
+	min-height: calc(var(--row-h) - 2 * var(--cell-pad));
+	padding: 0.125rem 0.25rem;
+	border-radius: 0.625rem;
+	background-color: var(--tag);
+	color: var(--color-tag-text);
+	text-align: center;
+	line-height: 1.15;
+	transition:
+		transform 0.15s ease,
+		box-shadow 0.15s ease,
+		opacity 0.25s ease,
+		filter 0.25s ease;
+
+	& + & {
+		margin-top: 0.25rem;
+	}
+
+	// Wide screens: title and tagline side by side ("YOGA Ashtanga"),
+	// wrapping only when a column is too narrow for both.
+	@include mq.media("lg") {
+		flex-flow: row wrap;
+		gap: 0 0.3em;
+		padding: 0.125rem 0.375rem;
+	}
+}
+
+// Only classes with a page of their own look and act clickable.
+.linked {
+	&:hover {
+		transform: translateY(-2px);
+		box-shadow: 0 3px 4px color-mix(in srgb, var(--color-tag-shadow) 35%, transparent);
+	}
+
+	&:active {
+		transform: translateY(1px);
+		box-shadow: 0 1px 1px color-mix(in srgb, var(--color-tag-shadow) 30%, transparent);
+	}
+
+	&:hover,
+	&:focus {
+		color: var(--color-tag-text);
+	}
+
+	&:focus-visible {
+		outline: 2px solid var(--color-border-focus);
+		outline-offset: 2px;
+	}
+}
+
+.mark {
+	position: absolute;
+	top: -0.375rem;
+	right: -0.25rem;
+	line-height: 1;
+}
+
+// Occasional events: there, but quieter than the weekly classes.
+.muted {
+	background-color: color-mix(in srgb, var(--tag) 70%, var(--color-bg-raised));
+	outline: 1px dashed var(--tag);
+	outline-offset: -1px;
+}
+
+// Another teacher is picked in the legend.
+.dimmed {
+	opacity: 0.2;
+	filter: grayscale(1);
+}
+
+.blu {
+	--tag: var(--color-tag-blu);
+}
+
+.salvia {
+	--tag: var(--color-tag-salvia);
+}
+
+.pesca {
+	--tag: var(--color-tag-pesca);
+}
+
+.glicine {
+	--tag: var(--color-tag-glicine);
+}
+
+// ─── Legend & footnotes ─────────────────────────────────────────────────────
+.legend {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 0.5rem 0.75rem;
+	margin-top: 1.5rem;
+}
+
+.legendItem {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+	padding: 0.375rem 0.875rem 0.375rem 0.5rem;
+	border: 1px solid transparent;
+	border-radius: 999px;
+	transition:
+		background-color 0.2s ease,
+		border-color 0.2s ease;
+
+	&:hover {
+		background-color: var(--color-bg-raised);
+	}
+
+	&:focus-visible {
+		outline: 2px solid var(--color-border-focus);
+		outline-offset: 2px;
+	}
+
+	&[aria-pressed="true"] {
+		border-color: var(--color-border);
+		background-color: var(--color-bg-raised);
+	}
+}
+
+.swatch {
+	width: 1.25rem;
+	height: 1.25rem;
+	border-radius: 50%;
+	background-color: var(--tag);
+}
+
+.notes {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 0.25rem 1.5rem;
+	margin-top: 1rem;
+	list-style: none;
+}
+
+.note {
+	display: flex;
+	gap: 0.375rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.class,
+	.legendItem {
+		transition: none;
+	}
+
+	.linked:hover,
+	.linked:active {
+		transform: none;
+	}
+}

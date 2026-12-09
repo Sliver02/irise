@@ -1,0 +1,65 @@
+{
+	"_commented": [
+		{ "day": "wed", "time": "06:00", "activity": "ashtanga", "teacher": "barbara" }
+	],
+	"days": ["mon", "tue", "wed", "thu", "fri", "sat"],
+	"teachers": {
+		"sarah": { "name": "Sarah Pompanin", "color": "blu" },
+		"barbara": { "name": "Barbara Dall'Ò", "color": "salvia" },
+		"paolo": { "name": "Paolo Da Deppo", "color": "pesca" },
+		"events": { "color": "glicine" }
+	},
+	"classes": [
+		{ "day": "mon", "time": "06:00", "activity": "ashtanga", "teacher": "barbara" },
+		{
+			"day": "wed",
+			"time": "06:00",
+			"activity": "yogaInPiazza",
+			"teacher": "events",
+			"note": "seasonal"
+		},
+
+		{ "day": "wed", "time": "09:00", "activity": "slowFlow", "teacher": "sarah" },
+		{ "day": "fri", "time": "09:00", "activity": "pilates", "teacher": "sarah" },
+
+		{ "day": "tue", "time": "10:00", "activity": "posturale", "teacher": "paolo" },
+		{ "day": "thu", "time": "10:00", "activity": "funzionale", "teacher": "barbara" },
+		{ "day": "sat", "time": "10:00", "activity": "vinyasa", "teacher": "sarah" },
+
+		{ "day": "thu", "time": "11:00", "activity": "flow", "teacher": "barbara" },
+
+		{ "day": "wed", "time": "13:00", "activity": "vinyasa", "teacher": "sarah" },
+		{ "day": "fri", "time": "13:00", "activity": "pilates", "teacher": "sarah" },
+
+		{
+			"day": "tue",
+			"time": "17:00",
+			"activity": "bimbi",
+			"teacher": "sarah",
+			"note": "limited"
+		},
+		{ "day": "wed", "time": "17:00", "activity": "vinyasa", "teacher": "sarah" },
+		{ "day": "thu", "time": "17:00", "activity": "balance", "teacher": "barbara" },
+
+		{ "day": "mon", "time": "18:00", "activity": "pilates", "teacher": "sarah" },
+		{ "day": "tue", "time": "18:00", "activity": "daZero", "teacher": "sarah" },
+		{ "day": "wed", "time": "18:00", "activity": "vinyasa", "teacher": "sarah" },
+		{ "day": "thu", "time": "18:00", "activity": "nidra", "teacher": "barbara" },
+		{ "day": "fri", "time": "18:00", "activity": "pilates", "teacher": "sarah" },
+		{
+			"day": "sat",
+			"time": "18:00",
+			"activity": "workshop",
+			"teacher": "events",
+			"note": "monthly",
+			"muted": true
+		},
+
+		{ "day": "wed", "time": "19:00", "activity": "meditazione", "teacher": "sarah" },
+
+		{ "day": "mon", "time": "19:15", "activity": "pilates", "teacher": "sarah" },
+		{ "day": "tue", "time": "19:15", "activity": "posturale", "teacher": "paolo" },
+		{ "day": "wed", "time": "19:15", "activity": "yinYoga", "teacher": "sarah" },
+		{ "day": "thu", "time": "19:15", "activity": "posturale", "teacher": "paolo" }
+	]
+}

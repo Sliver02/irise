@@ -10,12 +10,15 @@
 
 	--palette-blu-500: #a8bdc8; /* Blu Irise — principale */
 	--palette-blu-700: #8aa3b0;
+	--palette-blu-900: #4f6d7b; /* text-safe Blu: ~4.9:1 on Lino */
 
 	--palette-azzurro-500: #dce4e3; /* Azzurro luce — secondario */
+	--palette-azzurro-700: #97c2b4; /* deeper, greener Azzurro: acquamarina tag */
 
 	--palette-lino-100: #f8f4ec;
 	--palette-lino-500: #f1e9da; /* Lino — neutro */
 
+	--palette-cotto-300: #e2a27e; /* lighter, more orange Cotto: arancio tag */
 	--palette-cotto-500: #bd8065; /* Cotto — accento caldo */
 	--palette-cotto-700: #92593f; /* text-safe Cotto: 4.6:1 on Lino, 5.6:1 under white */
 	--palette-cotto-900: #7a4833;
@@ -24,6 +27,10 @@
 	--palette-ardesia-500: #4e6269; /* Ardesia — contrasto */
 	--palette-ardesia-700: #34454b;
 	--palette-ardesia-900: #243034;
+
+	// The one hue the palette lacks, from the printed flyer (timetable events);
+	// dusted toward Blu so it sits with the rest.
+	--palette-glicine-300: #c9b2d3; /* Glicine — lilla */
 
 	--palette-error-500: #a33a2b;
 	--palette-success-500: #3d6647;
@@ -40,6 +47,7 @@
 
 	--color-text: var(--palette-ardesia-700);
 	--color-text-secondary: var(--palette-ardesia-500);
+	--color-text-brand: var(--palette-blu-900);
 	--color-text-disabled: var(--palette-ardesia-300);
 	--color-text-inverse: var(--palette-lino-500);
 	--color-text-inverse-secondary: var(--palette-azzurro-500);
@@ -55,6 +63,14 @@
 
 	--color-accent: var(--palette-cotto-500);
 	--color-accent-hover: var(--palette-cotto-700);
+
+	// Category fills (timetable classes, legend). Text on them: --color-tag-text.
+	--color-tag-blu: var(--palette-blu-700);
+	--color-tag-salvia: var(--palette-azzurro-700);
+	--color-tag-pesca: var(--palette-cotto-300);
+	--color-tag-glicine: var(--palette-glicine-300);
+	--color-tag-text: var(--palette-white);
+	--color-tag-shadow: var(--palette-ardesia-900);
 
 	--color-error: var(--palette-error-500);
 	--color-success: var(--palette-success-500);
@@ -111,7 +127,10 @@ body {
 
 main {
 	width: 100%;
-	height: 100%;
+	// min-height, not height: until Lenis sets `html.lenis { height: auto }` on
+	// hydration, <body> is one viewport tall, so a fixed height cut <main> to the
+	// viewport and the footer was drawn over the rest of the hero.
+	min-height: 100%;
 }
 
 a {

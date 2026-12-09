@@ -1,17 +1,16 @@
-import { INAUGURATION } from "@/common/constants";
 import { RouteEnum } from "@/common/routeEnum";
 import { Button } from "@/components/atoms/Button";
 import { Container } from "@/components/atoms/Grid";
 import { Link, locales } from "@/i18n/routing";
 import heroImage from "@public/images/hero.jpg";
-import { CalendarHeart } from "lucide-react";
-import { useFormatter, useLocale, useTranslations } from "next-intl";
+import classNames from "classnames";
+import { CalendarDays } from "lucide-react";
+import { useLocale, useTranslations } from "next-intl";
 import Image from "next/image";
 import styles from "./Hero.module.scss";
 
 export const Hero = () => {
 	const t = useTranslations("hero");
-	const format = useFormatter();
 	const current = useLocale();
 
 	return (
@@ -29,14 +28,18 @@ export const Hero = () => {
 			</div>
 
 			<div className={styles.topBar}>
-				<a href={RouteEnum.INAUGURATION} className={styles.chip}>
-					<CalendarHeart size={16} aria-hidden />
-					{t("date", {
-						date: format.dateTime(INAUGURATION, { day: "numeric", month: "long" }),
-					})}
+				<a
+					href={RouteEnum.TIMETABLE}
+					className={classNames(styles.chip, "text--p-sm text--semibold")}
+				>
+					<CalendarDays size={16} aria-hidden />
+					{t("timetable")}
 				</a>
 
-				<nav aria-label={t("language")} className={styles.chip}>
+				<nav
+					aria-label={t("language")}
+					className={classNames(styles.chip, "text--p-sm text--semibold")}
+				>
 					{locales.map((locale) => (
 						<Link
 							key={locale}
@@ -56,9 +59,18 @@ export const Hero = () => {
 				<div className={styles.body}>
 					{/* The logo is painted by a CSS mask; the text stays for screen readers. */}
 					<h1 className={styles.logo}>Irise</h1>
-					<p className={styles.eyebrow}>{t("eyebrow")}</p>
-					<p className={styles.lead}>{t("lead")}</p>
-					<p className={styles.subtitle}>{t("subtitle")}</p>
+					<p
+						className={classNames(
+							styles.eyebrow,
+							"text--eyebrow text--color-secondary"
+						)}
+					>
+						{t("eyebrow")}
+					</p>
+					<p className={classNames(styles.lead, "text--font-heading")}>{t("lead")}</p>
+					<p className={classNames(styles.subtitle, "text--color-secondary")}>
+						{t("subtitle")}
+					</p>
 					<Button
 						size="large"
 						nativeButton={false}

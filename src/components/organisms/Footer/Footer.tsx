@@ -2,6 +2,8 @@ import { ADDRESS } from "@/common/constants";
 import { RouteEnum } from "@/common/routeEnum";
 import { Container } from "@/components/atoms/Grid";
 import { Instagram } from "@/components/atoms/SocialIcons";
+import { Link } from "@/i18n/routing";
+import classNames from "classnames";
 import { Mail, MapPin, Phone } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { ReactNode } from "react";
@@ -42,7 +44,7 @@ export const Footer = () => {
 			<Container>
 				<div className={styles.top}>
 					<div>
-						<p className={styles.wordmark}>Irise</p>
+						<p className="text--font-heading text--h-sm text--uppercase">Irise</p>
 						<p className={styles.tagline}>{t("tagline")}</p>
 						<ul className={styles.list}>
 							<li>
@@ -83,11 +85,13 @@ export const Footer = () => {
 					</div>
 
 					<div>
-						<h2 className={styles.heading}>{t("contacts")}</h2>
+						<h2 className={classNames(styles.heading, "text--eyebrow")}>
+							{t("contacts")}
+						</h2>
 						<div className={styles.people}>
 							{CONTACTS.map(({ name, links }) => (
 								<address key={name} className={styles.person}>
-									<p className={styles.name}>{name}</p>
+									<p className="text--font-heading text--p-xl">{name}</p>
 									<ul className={styles.list}>
 										{links.map(({ href, label, icon }) => {
 											const external = href.startsWith("http");
@@ -118,10 +122,13 @@ export const Footer = () => {
 					</div>
 				</div>
 
-				<p className={styles.bottom}>
+				<p className={classNames(styles.bottom, "text--p-sm")}>
 					<span>
 						© {new Date().getFullYear()} Irise — {t("copyright")} — P.IVA 01296210253
 					</span>
+					<Link href={RouteEnum.PRIVACY} className={styles.link}>
+						{t("privacy")}
+					</Link>
 					<span>
 						{t("credits")}{" "}
 						<a

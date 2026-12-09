@@ -1,0 +1,30 @@
+.privacy {
+	margin: 0;
+	padding: clamp(4rem, 12vw, 7rem) 0;
+}
+
+.inner {
+	max-width: 42rem;
+	margin: 0 auto;
+}
+
+.intro {
+	margin-top: 1rem;
+}
+
+.block {
+	margin-top: 2rem;
+}
+
+.link {
+	text-decoration: underline;
+}
+
+.updated {
+	margin-top: 2.5rem;
+}
+
+.back {
+	display: inline-block;
+	margin-top: 2rem;
+}
