@@ -23,7 +23,7 @@ export const Swirl = ({ d, lines = 6, gap = 9, className }: SwirlProps) => (
 	<svg
 		className={classNames(styles.swirl, className)}
 		viewBox="0 0 600 600"
-		preserveAspectRatio="xMidYMid slice"
+		preserveAspectRatio="xMinYMid slice"
 		aria-hidden
 	>
 		{Array.from({ length: lines }, (_, i) => {

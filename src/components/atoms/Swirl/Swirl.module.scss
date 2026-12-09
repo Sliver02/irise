@@ -1,3 +1,5 @@
+@use "../../../designSystem/mediaQueries" as mq;
+
 .swirl {
 	--swirl-ink: var(--color-accent);
 	--swirl-paper: var(--color-bg);
@@ -5,14 +7,22 @@
 	// The section's overflow: hidden crops it; paths run past the box so lines reach the edges.
 	--swirl-size: clamp(40rem, 60vw, 90rem);
 	position: absolute;
-	top: 50%;
-	left: 50%;
-	width: var(--swirl-size);
-	height: var(--swirl-size);
-	transform: translate(-50%, -50%);
+	// Phones: the section is taller than the square, so fill it (slice scales the art to cover).
+	inset: 0;
+	width: 100%;
+	height: 100%;
 	pointer-events: none;
 	fill: none;
 	stroke-linecap: round;
+
+	@include mq.media("md") {
+		inset: auto;
+		top: 50%;
+		left: 50%;
+		width: var(--swirl-size);
+		height: var(--swirl-size);
+		transform: translate(-50%, -50%);
+	}
 }
 
 // Drawn in once on load: pathLength={1} makes one dash the whole path.
