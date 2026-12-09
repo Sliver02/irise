@@ -6,7 +6,7 @@ import type { Locale } from "@/i18n/routing";
 
 // Production domain (no trailing slash).
 export const SITE_URL = "https://spazioirise.com";
-export const SITE_NAME = "Irise";
+export const SITE_NAME = "Spazio Irise";
 
 /** `og:locale` value for each supported locale. */
 export const OG_LOCALE: Record<Locale, string> = { en: "en_US", it: "it_IT" };
@@ -20,12 +20,12 @@ export const pages: Record<PageRoute, Page> = {
 	[RouteEnum.HOME]: {
 		image: "og.jpg",
 		it: {
-			title: "Irise | Yoga, pilates e meditazione",
+			title: "Spazio Irise | Yoga, pilates e meditazione",
 			description:
 				"Yoga, pilates, meditazione, trattamenti ayurveda e workshop a Pieve di Cadore, con Sarah Pompanin e Barbara Dall’Ò. Iscriviti alla newsletter per il calendario.",
 		},
 		en: {
-			title: "Irise | Yoga, Pilates and meditation",
+			title: "Spazio Irise | Yoga, Pilates and meditation",
 			description:
 				"Yoga, Pilates, meditation, Ayurvedic treatments and workshops in Pieve di Cadore, with Sarah Pompanin and Barbara Dall’Ò. Subscribe for the activity calendar.",
 		},
@@ -43,40 +43,52 @@ export const pages: Record<PageRoute, Page> = {
 	},
 };
 
-const address = {
-	"@type": "PostalAddress",
-	streetAddress: ADDRESS.street,
-	postalCode: ADDRESS.postalCode,
-	addressLocality: ADDRESS.city,
-	addressRegion: ADDRESS.region,
-	addressCountry: ADDRESS.country,
-};
-
 /** schema.org JSON-LD rendered in the root layout's <head>. Wrong data is worse than none. */
-export const structuredData = (locale: string) => ({
-	"@context": "https://schema.org",
-	"@graph": [
-		{
-			"@type": "WebSite",
-			name: SITE_NAME,
-			url: `${SITE_URL}/${locale}`,
-			inLanguage: locale,
+export const structuredData = (locale: string) => {
+	const isItalian = locale === "it";
+	const service = (it: string, en: string) => ({
+		"@type": "Offer",
+		itemOffered: { "@type": "Service", name: isItalian ? it : en },
+	});
+
+	// No telephone, geo, priceRange or opening hours: the studio has no central phone or
+	// booking (each professional takes their own), and none of those facts is confirmed.
+	return {
+		"@context": "https://schema.org",
+		"@type": "SportsActivityLocation",
+		name: SITE_NAME,
+		alternateName: "Irise",
+		url: `${SITE_URL}/${locale}`,
+		image: `${SITE_URL}/images/${pages[RouteEnum.HOME].image}`,
+		email: "info@spazioirise.com",
+		sameAs: [RouteEnum.IRISE_INSTAGRAM],
+		founder: {
+			"@type": "Person",
+			name: "Sarah Maria Ursula Pompanin",
+			sameAs: [RouteEnum.SARAH_INSTAGRAM],
 		},
-		{
-			"@type": "LocalBusiness",
-			name: SITE_NAME,
-			url: SITE_URL,
-			email: "info@spazioirise.com",
-			address,
+		address: {
+			"@type": "PostalAddress",
+			streetAddress: ADDRESS.street,
+			postalCode: ADDRESS.postalCode,
+			addressLocality: ADDRESS.city,
+			addressRegion: ADDRESS.region,
+			addressCountry: ADDRESS.country,
 		},
-		{
-			"@type": "Event",
-			name: locale === "it" ? "Inaugurazione di Irise" : "Irise opening day",
-			startDate: "2026-12-05T16:00:00+01:00",
-			eventStatus: "https://schema.org/EventScheduled",
-			eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
-			location: { "@type": "Place", name: SITE_NAME, address },
-			organizer: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
+		areaServed: [
+			{ "@type": "City", name: "Pieve di Cadore" },
+			{ "@type": "AdministrativeArea", name: "Cadore" },
+		],
+		hasOfferCatalog: {
+			"@type": "OfferCatalog",
+			name: isItalian ? "Attività" : "Activities",
+			itemListElement: [
+				service("Yoga", "Yoga"),
+				service("Pilates", "Pilates"),
+				service("Meditazione", "Meditation"),
+				service("Trattamenti ayurvedici", "Ayurvedic treatments"),
+				service("Workshop", "Workshops"),
+			],
 		},
-	],
-});
+	};
+};
