@@ -93,11 +93,32 @@
 		"error": "Qualcosa non ha funzionato. Riprova tra poco.",
 		"invalidEmail": "Inserisci un indirizzo email valido"
 	},
+	"collaborations": {
+		"eyebrow": "Collaborazioni",
+		"title": "Uno spazio da condividere",
+		"lead": "Irise è nato per accogliere pratiche diverse, e c'è posto anche per la tua.",
+		"body": "Una pratica da portare, un gruppo da ospitare per qualche giorno, ospiti a cui far scoprire il Cadore: se hai un'idea che può vivere in questa stanza, raccontacela. Ti rispondiamo di persona.",
+		"infoTitle": "Per un corso o un trattamento",
+		"infoBody": "Ogni attività è curata da chi la conduce: scrivi direttamente a loro, trovi i contatti in fondo alla pagina. Per tutto il resto c'è <email>info@spazioirise.com</email>.",
+		"name": "Nome e cognome",
+		"email": "Email",
+		"organization": "Attività o sito web (facoltativo)",
+		"message": "La tua idea",
+		"privacyNote": "Usiamo questi dati solo per risponderti. Leggi l’<link>informativa privacy</link>.",
+		"submit": "Invia la proposta",
+		"loading": "Invio…",
+		"success": "Grazie! Abbiamo ricevuto il tuo messaggio, ti rispondiamo presto.",
+		"error": "Qualcosa non ha funzionato. Riprova tra poco o scrivi a info@spazioirise.com.",
+		"nameRequired": "Inserisci il tuo nome",
+		"invalidEmail": "Inserisci un indirizzo email valido",
+		"messageRequired": "Scrivi qualche riga sulla tua idea",
+		"backHome": "Torna alla home"
+	},
 	"privacy": {
 		"eyebrow": "Privacy",
 		"title": "Informativa sul trattamento dei dati personali",
-		"intro": "Questa informativa spiega come trattiamo i dati che ci lasci iscrivendoti alla newsletter di Irise, ai sensi degli articoli 13 e 14 del Regolamento (UE) 2016/679 (GDPR).",
-		"updated": "Ultimo aggiornamento: 7 dicembre 2026",
+		"intro": "Questa informativa spiega come trattiamo i dati che ci lasci iscrivendoti alla newsletter di Irise o scrivendoci dalla pagina Collaborazioni, ai sensi degli articoli 13 e 14 del Regolamento (UE) 2016/679 (GDPR).",
+		"updated": "Ultimo aggiornamento: 9 dicembre 2026",
 		"sections": {
 			"controller": {
 				"title": "Titolare del trattamento",
@@ -123,6 +144,10 @@
 				"title": "Per quanto tempo",
 				"body": "Finché resti iscritto. Se annulli l'iscrizione smettiamo subito di scriverti; teniamo traccia della cancellazione solo per dimostrare di averla rispettata. Le iscrizioni mai confermate vengono cancellate entro 30 giorni."
 			},
+			"collaborations": {
+				"title": "Se ci scrivi dalla pagina Collaborazioni",
+				"body": "Raccogliamo nome, email, l'eventuale attività o sito web e il messaggio, solo per risponderti e valutare la tua proposta. La base giuridica è la tua richiesta (art. 6, par. 1, lett. b del GDPR). Il messaggio ci arriva via email tramite il servizio EmailJS e resta nella nostra casella di posta per il tempo necessario a seguire la proposta."
+			},
 			"rights": {
 				"title": "I tuoi diritti",
 				"body": "Puoi chiederci in qualsiasi momento di accedere ai tuoi dati, correggerli, cancellarli, limitarne il trattamento o riceverli in formato portabile, e puoi revocare il consenso senza conseguenze: basta il link «Annulla l'iscrizione» in fondo a ogni email, oppure una mail a <email>smup.yoga@gmail.com</email>. Hai anche il diritto di presentare reclamo al Garante per la protezione dei dati personali (www.garanteprivacy.it)."
@@ -135,7 +160,8 @@
 		"contacts": "Contatti",
 		"copyright": "Tutti i diritti riservati",
 		"credits": "Sito di",
-		"privacy": "Privacy"
+		"privacy": "Privacy",
+		"collaborations": "Collabora con noi"
 	},
 	"notFound": {
 		"title": "Pagina non trovata",

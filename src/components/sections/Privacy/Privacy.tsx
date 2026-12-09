@@ -12,10 +12,11 @@ const SECTIONS = [
 	"legalBasis",
 	"processors",
 	"retention",
+	"collaborations",
 	"rights",
 ] as const;
 
-/** Privacy policy for the newsletter, linked from the consent checkbox and the footer. */
+/** Privacy policy for the newsletter and the collaboration form, linked from both forms and the footer. */
 export const Privacy = () => {
 	const t = useTranslations("privacy");
 

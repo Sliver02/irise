@@ -4,7 +4,7 @@ import { Container } from "@/components/atoms/Grid";
 import { Instagram } from "@/components/atoms/SocialIcons";
 import { Link } from "@/i18n/routing";
 import classNames from "classnames";
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Handshake, Mail, MapPin, Phone } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { ReactNode } from "react";
 import styles from "./Footer.module.scss";
@@ -80,6 +80,14 @@ export const Footer = () => {
 									</span>
 									@spazio_irise
 								</a>
+							</li>
+							<li>
+								<Link href={RouteEnum.COLLABORATIONS} className={styles.link}>
+									<span className={styles.icon} aria-hidden>
+										<Handshake size={16} />
+									</span>
+									{t("collaborations")}
+								</Link>
 							</li>
 						</ul>
 					</div>

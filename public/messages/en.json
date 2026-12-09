@@ -93,11 +93,32 @@
 		"error": "Something went wrong. Please try again shortly.",
 		"invalidEmail": "Enter a valid email address"
 	},
+	"collaborations": {
+		"eyebrow": "Collaborations",
+		"title": "A space to share",
+		"lead": "Irise was made to host many practices, and there is room for yours too.",
+		"body": "A practice to bring, a group to host for a few days, guests who would love to discover Cadore: if you have an idea that could live in this room, tell us about it. We reply in person.",
+		"infoTitle": "For a class or a treatment",
+		"infoBody": "Each activity is run by the person who leads it: contact them directly, you'll find their details at the bottom of the page. For anything else, write to <email>info@spazioirise.com</email>.",
+		"name": "Full name",
+		"email": "Email",
+		"organization": "Business or website (optional)",
+		"message": "Your idea",
+		"privacyNote": "We use these details only to reply to you. Read the <link>privacy policy</link>.",
+		"submit": "Send your proposal",
+		"loading": "Sending…",
+		"success": "Thank you! We've received your message and will reply soon.",
+		"error": "Something went wrong. Try again shortly or write to info@spazioirise.com.",
+		"nameRequired": "Enter your name",
+		"invalidEmail": "Enter a valid email address",
+		"messageRequired": "Write a few lines about your idea",
+		"backHome": "Back to home"
+	},
 	"privacy": {
 		"eyebrow": "Privacy",
 		"title": "Privacy policy",
-		"intro": "This policy explains how we handle the data you give us when you subscribe to the Irise newsletter, under Articles 13 and 14 of Regulation (EU) 2016/679 (GDPR).",
-		"updated": "Last updated: 7 December 2026",
+		"intro": "This policy explains how we handle the data you give us when you subscribe to the Irise newsletter or write to us from the Collaborations page, under Articles 13 and 14 of Regulation (EU) 2016/679 (GDPR).",
+		"updated": "Last updated: 9 December 2026",
 		"sections": {
 			"controller": {
 				"title": "Data controller",
@@ -123,6 +144,10 @@
 				"title": "How long we keep it",
 				"body": "For as long as you stay subscribed. When you unsubscribe we stop writing to you straight away; we keep a record of the unsubscription only to show we respected it. Subscriptions never confirmed are deleted within 30 days."
 			},
+			"collaborations": {
+				"title": "If you write to us from the Collaborations page",
+				"body": "We collect your name, email address, your business or website if you give one, and your message, only to reply and assess your proposal. The legal basis is your own request (Article 6(1)(b) GDPR). The message reaches our mailbox through the EmailJS service and stays there for as long as we need to follow up on the proposal."
+			},
 			"rights": {
 				"title": "Your rights",
 				"body": "At any time you can ask us to access, correct or delete your data, restrict its processing or receive it in a portable format, and you can withdraw your consent with no consequences: use the \"Unsubscribe\" link at the bottom of every email, or write to <email>smup.yoga@gmail.com</email>. You also have the right to lodge a complaint with the Italian data protection authority, the Garante per la protezione dei dati personali (www.garanteprivacy.it)."
@@ -135,7 +160,8 @@
 		"contacts": "Contacts",
 		"copyright": "All rights reserved",
 		"credits": "Website by",
-		"privacy": "Privacy policy"
+		"privacy": "Privacy policy",
+		"collaborations": "Work with us"
 	},
 	"notFound": {
 		"title": "Page not found",

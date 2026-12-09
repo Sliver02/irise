@@ -12,7 +12,7 @@ export const SITE_NAME = "Spazio Irise";
 export const OG_LOCALE: Record<Locale, string> = { en: "en_US", it: "it_IT" };
 
 /** Routes that are real pages (anchors, mailto:, tel: and external URLs are excluded). */
-export type PageRoute = RouteEnum.HOME | RouteEnum.PRIVACY;
+export type PageRoute = RouteEnum.HOME | RouteEnum.PRIVACY | RouteEnum.COLLABORATIONS;
 
 // Every page route needs copy in every locale. TypeScript fails the build when one is missing.
 // Titles ≤ ~50 chars (SITE_NAME is appended), descriptions ≤ ~160, images under 5 MB.
@@ -39,6 +39,20 @@ export const pages: Record<PageRoute, Page> = {
 		en: {
 			title: "Privacy policy",
 			description: "How Irise handles the personal data of newsletter subscribers.",
+		},
+	},
+	// The page only alludes to who can collaborate; the explicit list lives here.
+	[RouteEnum.COLLABORATIONS]: {
+		image: "og.jpg",
+		it: {
+			title: "Collaborazioni: ritiri, corsi e partner",
+			description:
+				"Porta il tuo corso, workshop o ritiro di yoga a Irise, sulle Dolomiti a Pieve di Cadore. Collaboriamo con insegnanti, operatori olistici e strutture ricettive.",
+		},
+		en: {
+			title: "Collaborations: retreats, classes, partners",
+			description:
+				"Bring your class, workshop or yoga retreat to Irise in Pieve di Cadore, in the Dolomites. We work with teachers, holistic practitioners and local accommodation.",
 		},
 	},
 };
