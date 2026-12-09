@@ -29,12 +29,12 @@ export const pages: Record<PageRoute, Page> = {
 		it: {
 			title: "Spazio Irise | Yoga, pilates e meditazione",
 			description:
-				"Yoga, pilates, meditazione, trattamenti ayurveda e workshop a Pieve di Cadore, con Sarah Pompanin e Barbara Dall’Ò. Iscriviti alla newsletter per il calendario.",
+				"Yoga, pilates, ginnastica posturale, trattamenti ayurveda e workshop nello spazio di Pieve di Cadore. Scopri attività, orari e insegnanti.",
 		},
 		en: {
 			title: "Spazio Irise | Yoga, Pilates and meditation",
 			description:
-				"Yoga, Pilates, meditation, Ayurvedic treatments and workshops in Pieve di Cadore, with Sarah Pompanin and Barbara Dall’Ò. Subscribe for the activity calendar.",
+				"Yoga, Pilates, postural exercise, Ayurvedic treatments and workshops in our space in Pieve di Cadore. Discover activities, timetable and teachers.",
 		},
 	},
 	[RouteEnum.PRIVACY]: {
