@@ -4,9 +4,210 @@
 		"lead": "A place to feel welcome,\nto move and to take care of yourself.",
 		"subtitle": "Different experiences to discover and enjoy according to your own needs, at your own pace.",
 		"cta": "Join the newsletter",
-		"imageAlt": "A woman draws a heart on the misted window, facing the snowy mountains",
-		"language": "Language",
-		"timetable": "Weekly timetable"
+		"imageAlt": "The Irise room: arched windows, grey curtains and jute rugs on the checkered floor"
+	},
+	"nav": {
+		"activities": "Activities",
+		"people": "People",
+		"timetable": "Timetable",
+		"collaborations": "Collaborate"
+	},
+	"activities": {
+		"yoga": {
+			"title": "Yoga",
+			"tagline": "Anukalana Vinyasa, Yin, Hatha, Ashtanga",
+			"intro": "From a flowing practice led by the breath to the stillness of Yin: different styles, for beginners and for those who have practised for years.",
+			"about": [
+				"Yoga joins movement, breath and attention. Irise has no single style: each teacher brings their own, and dynamic and slow practices share the same room.",
+				"The postures (asana) go together with the breath (pranayama) and with moments of stillness and meditation. There is no shape to reach and no competition: every sequence comes with variations, so the practice fits the body you bring that day."
+			],
+			"variations": {
+				"anukalana": {
+					"name": "Anukalana Vinyasa",
+					"text": "Anukalana means integration: asana, pranayama and meditation together with work on fascia, meridians and energy centres. Fluid movement, coordinated with the breath, suitable for everyone."
+				},
+				"yin": {
+					"name": "Yin Yoga",
+					"text": "Slow, passive postures held for a long time, supported by cushions, blocks and blankets. You let go rather than push: the breath, not strength, opens the joints."
+				},
+				"hatha": {
+					"name": "Hatha",
+					"text": "Classical yoga: postures held for a few breaths, attention to alignment, pranayama and a final relaxation. A calm pace for building solid foundations."
+				},
+				"ashtanga": {
+					"name": "Ashtanga",
+					"text": "A fixed series of postures linked by the breath, always in the same order. A dynamic, intense practice that warms the body and trains consistency and focus."
+				},
+				"nidra": {
+					"name": "Yoga Nidra",
+					"text": "“Yogic sleep”: lying down, you follow a voice that guides relaxation through the body and the breath, in a state between waking and sleep."
+				},
+				"meditation": {
+					"name": "Meditation",
+					"text": "Seated, in silence or guided, you bring attention to the breath and to the present moment. A short time that trains calm and listening."
+				},
+				"kids": {
+					"name": "Kids yoga",
+					"text": "The Bimbiyoga method: stories, songs and games to explore postures, breath and listening, with small meditations."
+				},
+				"beginners": {
+					"name": "Yoga for beginners",
+					"text": "For those who have never practised: the basic postures, the breath and how to move without forcing, one step at a time."
+				}
+			},
+			"imageAlt": "Sarah in a side stretch over a light blue cushion, on the jute rug",
+			"gallery": [
+				"Sarah in an inversion in front of the arched window",
+				"Sarah preparing a headstand next to a column",
+				"Sarah seated with her back to us at the window, hands joined behind her back"
+			]
+		},
+		"pilates": {
+			"title": "Pilates",
+			"tagline": "Core, posture and breath",
+			"intro": "Slow, precise movements led by the breath, to strengthen the core, posture and flexibility.",
+			"about": [
+				"Pilates works on the body through slow, precise movements: each exercise starts from the centre and radiates outwards, strengthening the deep core and the postural muscles and improving flexibility and body awareness.",
+				"Every movement follows an inhale or an exhale. Sequences are offered without competition, and the class often ends with a few minutes of stillness, so the muscles can settle after the work."
+			],
+			"variations": {
+				"mat": {
+					"name": "Mat work",
+					"text": "Exercises on the mat with body weight only: control, core stability and stretching."
+				},
+				"props": {
+					"name": "With small equipment",
+					"text": "The soft ball and blocks add support or resistance and help you feel the muscles at work."
+				}
+			},
+			"imageAlt": "Sarah, in black, in a wide-legged forward fold, with the Pilates ball beside her",
+			"gallery": [
+				"Sarah in a floor exercise, one leg raised towards the ceiling",
+				"An exercise with a soft ball behind the knee"
+			]
+		},
+		"postural": {
+			"title": "Postural exercise",
+			"tagline": "Posture, mobility, breath",
+			"intro": "Targeted exercises to understand your posture, release stiffness and move with less effort every day.",
+			"about": [
+				"Postural exercise works on how we stand, sit and move. Slow, controlled exercises rebalance the muscle chains, mobilise the spine and strengthen the deep muscles that hold us up.",
+				"It is for people who sit for long hours, who feel a stiff back, or who simply want to move better. You work on the floor and standing, each at your own pace."
+			],
+			"variations": {
+				"spine": {
+					"name": "Spine mobility",
+					"text": "Slow bending, extending and twisting to give the back space and ease again."
+				},
+				"breath": {
+					"name": "Breath",
+					"text": "Learning to breathe with the diaphragm, to relax shoulders and neck and support posture."
+				},
+				"core": {
+					"name": "Deep strength",
+					"text": "Exercises for the deep muscles of the belly and back, which keep the body balanced."
+				}
+			},
+			"imageAlt": "One hand on the chest and one on the belly, feeling the breath",
+			"gallery": [
+				"A hand resting on the side, seated on the floor",
+				"Sarah in a forward bend, hands on the floor"
+			]
+		},
+		"treatments": {
+			"title": "Ayurvedic treatments",
+			"tagline": "With Barbara, by appointment",
+			"intro": "One-to-one treatments to release tension and find calm again. Barbara gives them by appointment: contact her to book yours.",
+			"about": [
+				"One-to-one treatments to release tension in the body and quiet the mind, in the calm of the room and without hurry.",
+				"They come from the Indian Ayurvedic tradition and from Thai tradition, together with guided relaxation and listening to sound."
+			],
+			"variations": {
+				"ayurvedic": {
+					"name": "Ayurvedic massage",
+					"text": "From the Indian tradition: flowing strokes with warm oil over the whole body, to nourish, release and rebalance."
+				},
+				"thai": {
+					"name": "Thai massage",
+					"text": "Pressure along the energy lines and passive stretches, received clothed on a mat on the floor."
+				},
+				"relaxation": {
+					"name": "Guided relaxation",
+					"text": "Lying down, a voice leads your attention through the body and the breath into deep relaxation."
+				},
+				"sound": {
+					"name": "Sound baths",
+					"text": "Singing bowls vibrate around the body: you lie down and listen, letting the sound bring calm."
+				}
+			},
+			"imageAlt": "A singing bowl played in a seated position on the mat",
+			"gallery": [
+				"A singing bowl balanced on the palm of a hand",
+				"The rim of a singing bowl with its wooden striker",
+				"Sarah stretched over a cushion, arms long, eyes closed"
+			]
+		},
+		"seasonal": {
+			"title": "Seasonal events",
+			"tagline": "Outdoor yoga, in parks and squares",
+			"intro": "When the weather turns, the practice leaves the room: yoga in the parks and squares of Cadore, with the mountains all around.",
+			"about": [
+				"When the days get longer, the practice moves to the parks and squares of Cadore. The same spirit as Irise, under the open sky.",
+				"Dates change with the seasons: places and times arrive with the newsletter."
+			],
+			"variations": {
+				"square": {
+					"name": "Yoga in the square",
+					"text": "Outdoor yoga classes in the squares of Cadore, open to every level."
+				},
+				"parks": {
+					"name": "In the parks",
+					"text": "Practice on the grass, with the earth under your feet and the mountains around."
+				}
+			},
+			"imageAlt": "Sarah at the arched window: autumn larches and the snowy Dolomites outside",
+			"gallery": [
+				"Sarah smiling at the arched window, with the larches and the snowy peaks",
+				"Sarah drawing a heart on the misted window, facing the lake and the mountains"
+			]
+		},
+		"workshops": {
+			"title": "Workshops",
+			"tagline": "One Saturday a month, one theme in depth",
+			"intro": "Sessions longer than a class to go deeper into a theme, a practice or a technique. Dates and topics arrive with the newsletter.",
+			"about": [
+				"One Saturday a month Irise hosts a workshop: a session longer than a class, to get into the detail of a theme, a practice or a technique.",
+				"Themes change every time: dates and topics arrive with the newsletter."
+			],
+			"variations": {
+				"monthly": {
+					"name": "Monthly workshops",
+					"text": "Once a month, on a Saturday, with a different theme each time."
+				},
+				"deep": {
+					"name": "In depth",
+					"text": "Time to go deep: technique, theory and practice together."
+				}
+			},
+			"imageAlt": "Rolled blankets, blocks and mats in a corner of the room, next to a plant",
+			"gallery": [
+				"Two rolled mats next to the window",
+				"Sitting cross-legged on the mat, next to a stick of palo santo"
+			]
+		}
+	},
+	"space": {
+		"eyebrow": "The space",
+		"title": "A place to slow down",
+		"body": "Irise is a warm, bright room made to welcome everyone: people who have practised for years and people walking in for the first time, at every age and in every body. Here you take your shoes off and slow down. Through the tall arched windows the view opens onto Lake Centro Cadore and the Dolomites, framed like a painting: a lookout where the breath finds its own pace.",
+		"cta": "See the timetable",
+		"gallery": [
+			"The checkered floor with jute rugs, between the grey curtains",
+			"The arched window of the room in the morning light",
+			"The room seen from behind a plant: mirrors, rugs and cushions",
+			"Lake Centro Cadore in the mist, framed by the arched window",
+			"A jute rug and the fairy lights on"
+		]
 	},
 	"timetable": {
 		"eyebrow": "Timetable",
@@ -172,5 +373,57 @@
 		"title": "Something went wrong",
 		"description": "An unexpected error occurred.",
 		"retry": "Try again"
+	},
+	"activitiesSection": {
+		"eyebrow": "Activities",
+		"title": "What happens at Irise",
+		"body": "Different practices, led by different people, in the same room. Pick the one that suits you.",
+		"discover": "Discover"
+	},
+	"peopleSection": {
+		"eyebrow": "People",
+		"title": "Who leads the practices",
+		"body": "Each activity is led by an independent professional. For information and sign-up, contact the person who runs it directly.",
+		"discover": "Contacts and classes"
+	},
+	"people": {
+		"sarah": {
+			"role": "Founder · Yoga and Pilates",
+			"photoAlt": "Sarah sitting on the mat in a brick-coloured sweater",
+			"bio": [
+				"Sarah is the founder of Irise and the idea behind it: an open space where different practices and people meet.",
+				"She has practised yoga since 2016. She trained with the Samadhi school in Milan, which founded Anukalana Yoga, and specialised in Yin Yoga, kids yoga and Pilates.",
+				"In summer she takes the practice outdoors, to places in the Dolomites, and runs private events and retreats."
+			],
+			"gallery": [
+				"Portrait of Sarah, curly hair over her face",
+				"Sarah's hands in motion, in black and white",
+				"Sarah lying on the floor of the room with a rolled rug"
+			]
+		},
+		"barbara": {
+			"role": "Yoga · Ayurvedic treatments"
+		},
+		"paolo": {
+			"role": "Postural exercise"
+		}
+	},
+	"activityPage": {
+		"eyebrow": "Activities",
+		"about": "The practice",
+		"variations": "Variations",
+		"people": "Who leads it",
+		"peopleEmpty": "For information write to <email>info@spazioirise.com</email>.",
+		"profile": "Profile and contacts",
+		"other": "Other activities",
+		"backHome": "Back to home"
+	},
+	"personPage": {
+		"eyebrow": "People",
+		"contacts": "Contacts",
+		"noContacts": "To reach {name}, write to <email>info@spazioirise.com</email>.",
+		"vat": "VAT no.",
+		"activities": "Practices",
+		"backHome": "Back to home"
 	}
 }

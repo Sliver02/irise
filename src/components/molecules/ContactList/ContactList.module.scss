@@ -1,0 +1,17 @@
+.list {
+	display: flex;
+	flex-direction: column;
+	gap: 0.625rem;
+}
+
+.link {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.75rem;
+	overflow-wrap: anywhere; // long emails on narrow phones
+}
+
+.icon {
+	width: 1.5rem;
+	color: var(--color-primary);
+}

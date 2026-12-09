@@ -1,0 +1,84 @@
+@use "../../../designSystem/mediaQueries" as mq;
+
+.activities {
+	position: relative;
+	overflow: hidden;
+	margin: 0;
+	padding: clamp(4rem, 12vw, 8rem) 0;
+	background-color: var(--color-bg);
+}
+
+.inner {
+	position: relative; // above the swirl
+}
+
+.mark {
+	width: 4rem;
+	margin-bottom: 1rem;
+	color: var(--color-primary);
+}
+
+.intro {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+}
+
+.body {
+	max-width: 36rem;
+	margin-top: 1rem;
+}
+
+// Phones: one column. md: two. lg: three, two rows.
+.grid {
+	display: grid;
+	gap: 1.25rem;
+	margin-top: 3rem;
+
+	@include mq.media("md") {
+		grid-template-columns: repeat(2, 1fr);
+	}
+
+	@include mq.media("lg") {
+		grid-template-columns: repeat(3, 1fr);
+		gap: 1.5rem;
+	}
+}
+
+.card {
+	border-radius: 1rem;
+}
+
+// Sized box for the fill image inside the Card's media slot.
+.frame {
+	position: relative;
+	display: block;
+	aspect-ratio: 3 / 2;
+}
+
+.image {
+	object-fit: cover;
+	transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+
+	.card:hover &,
+	.card:focus-visible & {
+		transform: scale(1.04);
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		transition: none;
+	}
+}
+
+// Fixed height, width from the drawing: every icon reads at the same size.
+.doodle {
+	width: auto;
+	height: 1.75rem;
+}
+
+.discover {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.375rem;
+}

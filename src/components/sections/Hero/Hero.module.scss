@@ -1,13 +1,10 @@
 @use "../../../designSystem/mediaQueries" as mq;
 
-$veil: var(--color-bg-inverse);
-
 // Split hero. Phones: photo on top, copy on Lino below. From md: copy panel on
-// the left, photo on the right. The top bar always spans the full page width.
+// the left, photo of the room on the right, one screen tall under the header.
 .hero {
 	display: grid;
 	grid-template-columns: 1fr;
-	grid-template-rows: auto 1fr auto;
 	margin: 0;
 	overflow: hidden;
 	color: var(--color-text);
@@ -15,10 +12,9 @@ $veil: var(--color-bg-inverse);
 
 	@include mq.media("md") {
 		grid-template-columns: 50% 1fr;
-		grid-template-rows: auto 1fr;
-		// Exactly one screen: the logo shrinks so the copy and CTA always fit.
 		// svh: mobile browser chrome does not push the bottom text off-screen.
-		height: 100svh;
+		// 72px is the sticky header's height from md.
+		height: calc(100svh - 72px);
 		min-height: 34rem; // very short windows scroll instead of crushing the copy
 	}
 
@@ -27,44 +23,22 @@ $veil: var(--color-bg-inverse);
 	}
 }
 
-.topBar {
-	grid-area: 1 / 1 / 2 / -1;
-	z-index: 1;
-	display: flex;
-	flex-wrap: wrap;
-	justify-content: space-between;
-	align-items: center;
-	gap: 0.75rem;
-	// Same side padding as the Container, without its max-width cap.
-	padding: 1.25rem 1rem 0;
-
-	@include mq.media("sm") {
-		padding-inline: 2rem;
-	}
-
-	@include mq.media("lg") {
-		padding-inline: 2.5rem;
-	}
-}
-
 .photo {
-	grid-area: 1 / 1 / 3 / 2;
 	position: relative;
 	min-height: 55svh;
-	// Clips the image's settle zoom: without it the scaled photo spills over the
-	// copy panel and shrinks back, as if the left column were squashed on load.
+	// Clips the image's settle zoom so it never spills over the copy panel.
 	overflow: hidden;
 
 	@include mq.media("md") {
-		grid-area: 1 / 2 / 3 / 3;
+		grid-area: 1 / 2;
 		min-height: 0;
 	}
 }
 
 .image {
 	object-fit: cover;
-	// Keeps the heart and the woman in frame on every crop.
-	object-position: 65% 60%;
+	// Keeps the arched window in frame on every crop.
+	object-position: 30% 50%;
 	animation: settle 1.8s cubic-bezier(0.22, 1, 0.36, 1) both;
 
 	@media (prefers-reduced-motion: reduce) {
@@ -78,50 +52,21 @@ $veil: var(--color-bg-inverse);
 	}
 }
 
-.content {
-	grid-area: 3 / 1;
-	padding-top: clamp(2.5rem, 6svh, 4rem);
-	padding-bottom: clamp(2.5rem, 6svh, 4rem);
+.copy {
+	position: relative;
+	display: flex;
+	min-height: 0;
 
 	@include mq.media("md") {
-		grid-area: 2 / 1;
-		min-height: 0;
+		grid-area: 1 / 1;
 	}
 }
 
-// Frosted pill: its own dark fill keeps the text legible over the sky and on Lino.
-.chip {
-	display: inline-flex;
-	align-items: center;
-	gap: 0.5rem;
-	padding: 0.5rem 1rem;
-	border-radius: 999px;
-	border: 1px solid color-mix(in srgb, var(--color-text-inverse) 30%, transparent);
-	background-color: color-mix(in srgb, #{$veil} 65%, transparent);
-	backdrop-filter: blur(8px);
-	color: var(--color-text-inverse);
-
-	&:hover,
-	&:focus-visible {
-		color: var(--color-text-inverse);
-		border-color: var(--color-text-inverse);
-	}
-}
-
-.language {
-	padding: 0 0.25rem;
-	color: var(--color-text-inverse-secondary);
-
-	&:hover,
-	&:focus {
-		color: var(--color-text-inverse);
-	}
-
-	&[aria-current] {
-		color: var(--color-text-inverse);
-		text-decoration: underline;
-		text-underline-offset: 0.3em;
-	}
+.content {
+	position: relative; // above the swirl
+	display: flex;
+	padding-top: clamp(2.5rem, 6svh, 4rem);
+	padding-bottom: clamp(2.5rem, 6svh, 4rem);
 }
 
 .body {
@@ -153,7 +98,7 @@ $veil: var(--color-bg-inverse);
 		flex: 1 1 0;
 		width: 100%;
 		min-height: 6rem;
-		max-height: min(36rem, 58svh);
+		max-height: min(32rem, 50svh);
 		aspect-ratio: auto;
 	}
 }
@@ -163,27 +108,25 @@ $veil: var(--color-bg-inverse);
 	white-space: pre-line; // honours the "\n" in the message, like the flyer's two lines
 
 	@include mq.media("md") {
-		margin-top: clamp(1rem, 3.5svh, 2.5rem);
+		margin-top: clamp(1rem, 3svh, 2rem);
 	}
 }
 
 // Fluid copy: the one place off the type scale, because the hero must fit one
-// screen. Breakpoints pick the vw factor (the copy column is 100%, 50% or 40%
-// of the page); min(vw, svh) also shrinks it on short, wide windows, so the
-// logo, which takes the height left over, stays the protagonist.
+// screen. min(vw, svh) also shrinks it on short, wide windows.
 .lead {
 	margin-top: 0.75rem;
-	font-size: clamp(1.5rem, 6.4vw, 2rem);
-	line-height: 1.1;
+	font-size: clamp(2rem, 9vw, 2.75rem);
+	line-height: 1;
 	white-space: pre-line; // honours the "\n" in the message
 
 	@include mq.media("md") {
 		margin-top: clamp(0.375rem, 1.2svh, 0.75rem);
-		font-size: clamp(1.375rem, min(3vw, 4svh), 2.25rem);
+		font-size: clamp(1.75rem, min(4.2vw, 5.5svh), 3.25rem);
 	}
 
 	@include mq.media("lg") {
-		font-size: clamp(1.375rem, min(2.1vw, 4svh), 2.25rem);
+		font-size: clamp(1.75rem, min(3vw, 5.5svh), 3.25rem);
 	}
 }
 
@@ -205,6 +148,6 @@ $veil: var(--color-bg-inverse);
 	margin-top: 1.75rem;
 
 	@include mq.media("md") {
-		margin-top: clamp(1rem, 3.5svh, 1.75rem);
+		margin-top: clamp(1rem, 3svh, 1.75rem);
 	}
 }

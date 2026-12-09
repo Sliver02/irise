@@ -4,9 +4,210 @@
 		"lead": "Un luogo in cui sentirsi accolti,\nmuoversi e prendersi cura di sé.",
 		"subtitle": "Esperienze diverse, da scoprire e vivere secondo le proprie esigenze, con i propri tempi.",
 		"cta": "Iscriviti alla newsletter",
-		"imageAlt": "Una ragazza disegna un cuore sul vetro appannato, davanti alle montagne innevate",
-		"language": "Lingua",
-		"timetable": "Orari settimanali"
+		"imageAlt": "La sala di Irise: le finestre ad arco, le tende grigie e i tappeti di juta sul pavimento a scacchi"
+	},
+	"nav": {
+		"activities": "Attività",
+		"people": "Persone",
+		"timetable": "Orari",
+		"collaborations": "Collabora"
+	},
+	"activities": {
+		"yoga": {
+			"title": "Yoga",
+			"tagline": "Anukalana Vinyasa, Yin, Hatha, Ashtanga",
+			"intro": "Dalla pratica fluida guidata dal respiro all'immobilità dello Yin: stili diversi, per chi comincia e per chi pratica da anni.",
+			"about": [
+				"Lo yoga unisce movimento, respiro e attenzione. A Irise non c'è un solo stile: ogni insegnante porta il proprio, e nella stessa sala convivono pratiche dinamiche e pratiche lente.",
+				"Le posizioni (asana) si accompagnano al respiro (pranayama) e a momenti di quiete e meditazione. Non c'è una forma da raggiungere né una gara: ogni sequenza si propone con varianti, così la pratica si adatta al corpo di quel giorno."
+			],
+			"variations": {
+				"anukalana": {
+					"name": "Anukalana Vinyasa",
+					"text": "Anukalana significa integrazione: asana, pranayama e meditazione insieme al lavoro su miofascia, meridiani e centri energetici. Movimento fluido, coordinato con il respiro, adatto a tutti."
+				},
+				"yin": {
+					"name": "Yin Yoga",
+					"text": "Posizioni lente e passive, tenute a lungo con l'aiuto di cuscini, blocchi e coperte. Si lascia andare più che spingere: il respiro, non la forza, apre le articolazioni."
+				},
+				"hatha": {
+					"name": "Hatha",
+					"text": "Lo yoga classico: posizioni tenute per qualche respiro, attenzione all'allineamento, pranayama e rilassamento finale. Un ritmo calmo per costruire basi solide."
+				},
+				"ashtanga": {
+					"name": "Ashtanga",
+					"text": "Una sequenza fissa di posizioni concatenate dal respiro, sempre nello stesso ordine. Pratica dinamica e intensa, che scalda il corpo e allena costanza e concentrazione."
+				},
+				"nidra": {
+					"name": "Yoga Nidra",
+					"text": "Il «sonno yogico»: sdraiati, si segue una voce che guida il rilassamento attraverso il corpo e il respiro, in uno stato tra veglia e sonno."
+				},
+				"meditation": {
+					"name": "Meditazione",
+					"text": "Seduti, in silenzio o con una guida, si porta l'attenzione al respiro e al momento presente. Un tempo breve che allena calma e ascolto."
+				},
+				"kids": {
+					"name": "Yoga bimbi",
+					"text": "Il metodo Bimbiyoga: storie, canzoni e giochi per esplorare le posizioni, il respiro e l'ascolto, con piccole meditazioni."
+				},
+				"beginners": {
+					"name": "Yoga da zero",
+					"text": "Per chi non ha mai praticato: le posizioni di base, il respiro e come muoversi senza forzare, un passo alla volta."
+				}
+			},
+			"imageAlt": "Sarah in un allungamento laterale sopra un cuscino azzurro, sul tappeto di juta",
+			"gallery": [
+				"Sarah in una posizione capovolta davanti alla finestra ad arco",
+				"Sarah si prepara alla verticale sulla testa accanto a una colonna",
+				"Sarah seduta di spalle davanti alla finestra, le mani giunte dietro la schiena"
+			]
+		},
+		"pilates": {
+			"title": "Pilates",
+			"tagline": "Core, postura e respiro",
+			"intro": "Movimenti lenti e precisi, guidati dal respiro, per rafforzare il centro del corpo, la postura e la flessibilità.",
+			"about": [
+				"Il pilates lavora sul corpo con movimenti lenti e precisi: ogni esercizio parte dal centro e si irradia verso l'esterno, rafforzando il core profondo e i muscoli posturali e migliorando flessibilità e consapevolezza del corpo.",
+				"Ogni movimento segue un'inspirazione o un'espirazione. Le sequenze si propongono senza competizione, e la lezione si chiude spesso con qualche minuto di immobilità, perché i muscoli si assestino dopo il lavoro."
+			],
+			"variations": {
+				"mat": {
+					"name": "A corpo libero",
+					"text": "Esercizi sul tappetino con il solo peso del corpo: controllo, stabilità del centro e allungamento."
+				},
+				"props": {
+					"name": "Con piccoli attrezzi",
+					"text": "La palla morbida e i mattoncini aggiungono sostegno o resistenza e aiutano a sentire i muscoli che lavorano."
+				}
+			},
+			"imageAlt": "Sarah, in nero, in un allungamento in avanti a gambe divaricate, con la palla da pilates accanto",
+			"gallery": [
+				"Sarah in un esercizio a terra, una gamba sollevata verso il soffitto",
+				"Un esercizio con la palla morbida dietro il ginocchio"
+			]
+		},
+		"postural": {
+			"title": "Ginnastica posturale",
+			"tagline": "Postura, mobilità, respiro",
+			"intro": "Esercizi mirati per conoscere la propria postura, sciogliere le rigidità e muoversi con meno fatica ogni giorno.",
+			"about": [
+				"La ginnastica posturale lavora su come stiamo in piedi, seduti e in movimento. Con esercizi lenti e controllati si riequilibrano le catene muscolari, si mobilizza la colonna e si rinforzano i muscoli profondi che ci sostengono.",
+				"È per chi passa molte ore seduto, per chi sente la schiena rigida o per chi vuole semplicemente muoversi meglio. Si lavora a terra e in piedi, ognuno con i propri tempi."
+			],
+			"variations": {
+				"spine": {
+					"name": "Mobilità della colonna",
+					"text": "Movimenti lenti di flessione, estensione e rotazione per ridare spazio e scioltezza alla schiena."
+				},
+				"breath": {
+					"name": "Respiro",
+					"text": "Imparare a respirare con il diaframma, per rilassare spalle e collo e sostenere la postura."
+				},
+				"core": {
+					"name": "Rinforzo profondo",
+					"text": "Esercizi per i muscoli profondi di addome e schiena, che tengono il corpo in equilibrio."
+				}
+			},
+			"imageAlt": "Una mano sul petto e una sull'addome, per sentire il respiro",
+			"gallery": [
+				"Una mano appoggiata sul fianco, seduti a terra",
+				"Sarah in un piegamento in avanti, le mani a terra"
+			]
+		},
+		"treatments": {
+			"title": "Trattamenti ayurvedici",
+			"tagline": "Con Barbara, su appuntamento",
+			"intro": "Trattamenti individuali per sciogliere le tensioni e ritrovare calma. Li tiene Barbara, su appuntamento: contattala per fissare il tuo.",
+			"about": [
+				"Trattamenti uno a uno, per sciogliere le tensioni del corpo e calmare la mente, nella quiete della sala e senza fretta.",
+				"Vengono dalla tradizione ayurvedica indiana e da quella thailandese, insieme a pratiche di rilassamento guidato e di ascolto del suono."
+			],
+			"variations": {
+				"ayurvedic": {
+					"name": "Massaggio ayurvedico",
+					"text": "Dalla tradizione indiana: manovre fluide con olio caldo su tutto il corpo, per nutrire, sciogliere e riequilibrare."
+				},
+				"thai": {
+					"name": "Massaggio thai",
+					"text": "Pressioni lungo le linee energetiche e allungamenti passivi, ricevuti vestiti su un materassino a terra."
+				},
+				"relaxation": {
+					"name": "Rilassamento guidato",
+					"text": "Sdraiati, una voce accompagna l'attenzione nel corpo e nel respiro fino a un rilassamento profondo."
+				},
+				"sound": {
+					"name": "Bagni di suono",
+					"text": "Le campane tibetane vibrano intorno al corpo: si ascolta, sdraiati, lasciando che il suono porti calma."
+				}
+			},
+			"imageAlt": "Una campana tibetana suonata in posizione seduta, sul tappetino",
+			"gallery": [
+				"Una campana tibetana in equilibrio sul palmo della mano",
+				"Il bordo di una campana tibetana con il batacchio di legno",
+				"Sarah distesa su un cuscino, le braccia allungate, a occhi chiusi"
+			]
+		},
+		"seasonal": {
+			"title": "Eventi stagionali",
+			"tagline": "Yoga all'aperto, nei parchi e nelle piazze",
+			"intro": "Con la bella stagione la pratica esce dalla sala: yoga nei parchi e nelle piazze del Cadore, con le montagne intorno.",
+			"about": [
+				"Quando le giornate si allungano, la pratica si sposta nei parchi e nelle piazze del Cadore. Lo stesso spirito di Irise, sotto il cielo aperto.",
+				"Gli appuntamenti cambiano con le stagioni: date e luoghi arrivano con la newsletter."
+			],
+			"variations": {
+				"square": {
+					"name": "Yoga in piazza",
+					"text": "Lezioni di yoga all'aperto nelle piazze del Cadore, aperte a tutti i livelli."
+				},
+				"parks": {
+					"name": "Nei parchi",
+					"text": "Pratiche sull'erba, con la terra sotto i piedi e le montagne intorno."
+				}
+			},
+			"imageAlt": "Sarah alla finestra ad arco: fuori i larici d'autunno e le Dolomiti innevate",
+			"gallery": [
+				"Sarah sorride davanti alla finestra ad arco, con i larici e le cime innevate",
+				"Sarah disegna un cuore sul vetro appannato, davanti al lago e alle montagne"
+			]
+		},
+		"workshops": {
+			"title": "Workshop",
+			"tagline": "Un sabato al mese, un tema da approfondire",
+			"intro": "Incontri più lunghi di una lezione per approfondire un tema, una pratica o una tecnica. Date e argomenti arrivano con la newsletter.",
+			"about": [
+				"Un sabato al mese Irise ospita un workshop: un incontro più lungo di una lezione, per entrare nei dettagli di un tema, di una pratica o di una tecnica.",
+				"I temi cambiano di volta in volta: date e argomenti arrivano con la newsletter."
+			],
+			"variations": {
+				"monthly": {
+					"name": "Workshop mensili",
+					"text": "Una volta al mese, il sabato, con un tema diverso ogni volta."
+				},
+				"deep": {
+					"name": "Approfondimenti",
+					"text": "Il tempo per andare a fondo: tecnica, teoria e pratica insieme."
+				}
+			},
+			"imageAlt": "Coperte arrotolate, mattoncini e tappetini nell'angolo della sala, accanto a una pianta",
+			"gallery": [
+				"Due tappetini arrotolati accanto alla finestra",
+				"Seduti a gambe incrociate sul tappetino, accanto a un bastoncino di palo santo"
+			]
+		}
+	},
+	"space": {
+		"eyebrow": "Lo spazio",
+		"title": "Un posto per rallentare",
+		"body": "Irise è una sala calda e luminosa, pensata per accogliere chiunque: chi pratica da anni e chi entra per la prima volta, a ogni età e con ogni corpo. Qui ci si toglie le scarpe e si rallenta. Dalle grandi finestre ad arco lo sguardo si apre sul lago di Centro Cadore e sulle Dolomiti, incorniciati come in un quadro: un punto panoramico dove il respiro trova da solo il suo ritmo.",
+		"cta": "Guarda gli orari",
+		"gallery": [
+			"Il pavimento a scacchi con i tappeti di juta, tra le tende grigie",
+			"La finestra ad arco della sala, con la luce del mattino",
+			"La sala vista da dietro una pianta: specchi, tappeti e cuscini",
+			"Il lago di Centro Cadore tra la nebbia, incorniciato dalla finestra ad arco",
+			"Un tappeto di juta e le lucine accese"
+		]
 	},
 	"timetable": {
 		"eyebrow": "Orari",
@@ -172,5 +373,57 @@
 		"title": "Qualcosa è andato storto",
 		"description": "Si è verificato un errore imprevisto.",
 		"retry": "Riprova"
+	},
+	"activitiesSection": {
+		"eyebrow": "Attività",
+		"title": "Cosa succede a Irise",
+		"body": "Pratiche diverse, guidate da persone diverse, nella stessa sala. Scegli quella che fa per te.",
+		"discover": "Scopri"
+	},
+	"peopleSection": {
+		"eyebrow": "Persone",
+		"title": "Chi guida le pratiche",
+		"body": "Ogni attività è guidata da un professionista indipendente. Per informazioni e iscrizioni contatta direttamente chi la tiene.",
+		"discover": "Contatti e lezioni"
+	},
+	"people": {
+		"sarah": {
+			"role": "Fondatrice · Yoga e pilates",
+			"photoAlt": "Sarah seduta sul tappeto, con un maglione color mattone",
+			"bio": [
+				"Sarah è la fondatrice di Irise e l'idea che c'è dietro: uno spazio aperto, dove pratiche e persone diverse si incontrano.",
+				"Pratica yoga dal 2016. Si è formata con la scuola Samadhi di Milano, che ha fondato lo Yoga Anukalana, e si è specializzata in Yin Yoga, yoga per bambini e pilates.",
+				"D'estate porta la pratica all'aperto, in luoghi delle Dolomiti, e organizza eventi privati e ritiri."
+			],
+			"gallery": [
+				"Ritratto di Sarah, i capelli ricci sul viso",
+				"Le mani di Sarah in movimento, in bianco e nero",
+				"Sarah sdraiata sul pavimento della sala, con un tappeto arrotolato"
+			]
+		},
+		"barbara": {
+			"role": "Yoga · Trattamenti ayurvedici"
+		},
+		"paolo": {
+			"role": "Ginnastica posturale"
+		}
+	},
+	"activityPage": {
+		"eyebrow": "Attività",
+		"about": "La pratica",
+		"variations": "Le varianti",
+		"people": "Chi la guida",
+		"peopleEmpty": "Per informazioni scrivi a <email>info@spazioirise.com</email>.",
+		"profile": "Profilo e contatti",
+		"other": "Altre attività",
+		"backHome": "Torna alla home"
+	},
+	"personPage": {
+		"eyebrow": "Persone",
+		"contacts": "Contatti",
+		"noContacts": "Per contattare {name} scrivi a <email>info@spazioirise.com</email>.",
+		"vat": "P. IVA",
+		"activities": "Le pratiche",
+		"backHome": "Torna alla home"
 	}
 }

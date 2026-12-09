@@ -1,0 +1,211 @@
+@use "../../../designSystem/mediaQueries" as mq;
+
+.page {
+	background-color: var(--color-bg);
+}
+
+// Same split as the home hero, lower: phones photo then copy; from md copy left, photo right.
+.top {
+	display: grid;
+
+	@include mq.media("md") {
+		grid-template-columns: 1fr 1fr;
+		min-height: min(40rem, calc(100svh - 72px));
+	}
+}
+
+.photo {
+	position: relative;
+	min-height: 45svh;
+
+	@include mq.media("md") {
+		grid-area: 1 / 2;
+		min-height: 0;
+	}
+}
+
+.image {
+	object-fit: cover;
+}
+
+.copy {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: flex-start;
+	padding: clamp(2.5rem, 8vw, 5rem) 1rem;
+
+	@include mq.media("sm") {
+		padding-inline: 2rem;
+	}
+
+	@include mq.media("lg") {
+		padding-inline: max(2.5rem, (100vw - 1440px) / 2 + 2.5rem) 4rem;
+	}
+}
+
+.doodle {
+	width: 3.5rem;
+	margin-bottom: 1.25rem;
+	color: var(--color-primary);
+}
+
+.intro {
+	max-width: 32rem;
+	margin-top: 1rem;
+}
+
+.details {
+	padding-top: clamp(3rem, 8vw, 5rem);
+	padding-bottom: clamp(4rem, 10vw, 6rem);
+}
+
+// Phones: heading over text. From md: heading left, text right.
+// Inner <section>s reset the global `section { margin: 3rem auto }`: auto side margins
+// would shrink them to their content inside the flex Container.
+.about {
+	margin: 0;
+	display: grid;
+	gap: 1.25rem;
+
+	@include mq.media("md") {
+		grid-template-columns: 1fr 2fr;
+		gap: 4rem;
+	}
+}
+
+.aboutText {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+	max-width: 44rem;
+}
+
+.gallery {
+	margin-top: clamp(3rem, 8vw, 5rem);
+}
+
+.section {
+	margin: clamp(3rem, 8vw, 5rem) 0 0;
+}
+
+.variations {
+	display: grid;
+	gap: 1rem;
+	margin-top: 1.5rem;
+
+	@include mq.media("sm") {
+		grid-template-columns: repeat(2, 1fr);
+	}
+
+	@include mq.media("lg") {
+		grid-template-columns: repeat(4, 1fr);
+	}
+}
+
+.variation {
+	border-radius: 1rem;
+}
+
+// Fixed height, width from the drawing: every icon reads at the same size.
+.icon {
+	width: auto;
+	height: 1.75rem;
+}
+
+.people {
+	display: grid;
+	gap: 1.25rem;
+	margin-top: 1.5rem;
+
+	@include mq.media("sm") {
+		grid-template-columns: repeat(2, 1fr);
+	}
+
+	@include mq.media("lg") {
+		grid-template-columns: repeat(3, 1fr);
+	}
+}
+
+.person {
+	border-radius: 1rem;
+}
+
+.portrait {
+	position: relative;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	aspect-ratio: 16 / 9;
+	color: var(--color-text-secondary);
+	background-color: var(--color-bg-sunken);
+}
+
+.flower {
+	width: auto;
+	height: 60%;
+}
+
+.profile {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.375rem;
+}
+
+.empty {
+	max-width: 40rem;
+	margin-top: 1.25rem;
+}
+
+.link {
+	text-decoration: underline;
+	text-underline-offset: 0.2em;
+}
+
+.other {
+	margin-top: clamp(3rem, 8vw, 5rem);
+	padding-top: 2rem;
+	border-top: 1px solid var(--color-border);
+}
+
+// Rows stretch, links fill their cell: every card is the same height.
+.otherList {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 1rem;
+	margin-top: 1.25rem;
+
+	@include mq.media("md") {
+		grid-template-columns: repeat(5, 1fr);
+	}
+}
+
+.otherLink {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+	height: 100%;
+	padding: 1rem;
+	border: 1px solid var(--color-border);
+	border-radius: 0.75rem;
+	color: var(--color-text);
+	transition: border-color 0.2s ease;
+
+	&:hover,
+	&:focus-visible {
+		border-color: var(--color-border-focus);
+	}
+}
+
+.otherDoodle {
+	width: auto;
+	height: 2rem;
+	color: var(--color-primary);
+}
+
+.back {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+	margin-top: 3rem;
+}

@@ -1,8 +1,10 @@
 "use client";
 
-import timetable from "@/common/timetable.json";
+import { activityOfClass } from "@/common/activities";
+import { type Class, type Note, timetable as data, weekday } from "@/common/timetable";
 import { Card } from "@/components/atoms/Card";
 import { FadeIn } from "@/components/atoms/FadeIn";
+import { Doodle } from "@/components/atoms/Doodle";
 import { Container } from "@/components/atoms/Grid";
 import { Link } from "@/i18n/routing";
 import classNames from "classnames";
@@ -11,41 +13,11 @@ import { useFormatter, useTranslations } from "next-intl";
 import { type CSSProperties, useState } from "react";
 import styles from "./Timetable.module.scss";
 
-const DAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"] as const;
-type Day = (typeof DAYS)[number];
-
 /** Footnotes, in the order they are listed under the table. */
 const NOTES = { limited: Star, monthly: CalendarDays, seasonal: Sun } satisfies Record<
-	string,
+	Note,
 	LucideIcon
 >;
-type Note = keyof typeof NOTES;
-
-interface Teacher {
-	/** People have a name; "events" takes its label from the messages. */
-	name?: string;
-	color: "blu" | "salvia" | "pesca" | "glicine";
-}
-
-interface Class {
-	day: Day;
-	/** Start time, "HH:MM". Each distinct time is one row. */
-	time: string;
-	/** Key into `timetable.activities` in the messages. */
-	activity: string;
-	teacher: string;
-	note?: Note;
-	/** Occasional: shown greyed out. */
-	muted?: boolean;
-	/** Dedicated page, once it exists. */
-	href?: string;
-}
-
-const data = timetable as {
-	days: Day[];
-	teachers: Record<string, Teacher>;
-	classes: Class[];
-};
 
 const times = [...new Set(data.classes.map((c) => c.time))].sort();
 const notesUsed = (Object.keys(NOTES) as Note[]).filter((note) =>
@@ -59,9 +31,6 @@ const NoteIcon = ({ note }: { note: Note }) => {
 		<Icon size="1em" strokeWidth={2.25} fill={note === "limited" ? "currentColor" : "none"} />
 	);
 };
-
-/** 1 January 2024 was a Monday: offset from it to get a weekday's name in any locale. */
-const weekday = (day: Day) => new Date(Date.UTC(2024, 0, 1 + DAYS.indexOf(day)));
 
 export const Timetable = () => {
 	const t = useTranslations("timetable");
@@ -101,10 +70,12 @@ export const Timetable = () => {
 			[styles.dimmed]: focus !== null && focus !== c.teacher,
 		});
 
-		return c.href ? (
+		const href = activityOfClass(c)?.href;
+
+		return href ? (
 			<Link
 				key={`${c.activity}-${c.teacher}`}
-				href={c.href}
+				href={href}
 				className={classNames(className, styles.linked)}
 			>
 				{content}
@@ -119,10 +90,8 @@ export const Timetable = () => {
 	return (
 		<section id="timetable" className={styles.timetable}>
 			<Container>
-				<div
-					className={styles.inner}
-					style={{ "--rows": times.length } as CSSProperties}
-				>
+				<div className={styles.inner} style={{ "--rows": times.length } as CSSProperties}>
+					<Doodle name="calendar" className={styles.sectionMark} />
 					<p className="text--eyebrow text--color-primary">{t("eyebrow")}</p>
 					<h2 id="timetable-title">{t("title")}</h2>
 					<p className={classNames(styles.body, "text--p-lg text--color-secondary")}>
