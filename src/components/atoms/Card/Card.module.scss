@@ -63,6 +63,16 @@
 	}
 }
 
+// Bleeds over the card's padding to the top and side edges, like .divider below.
+.media {
+	position: relative;
+	margin: calc(var(--card-padding-y) * -1) calc(var(--card-padding-x) * -1) 0;
+	overflow: hidden;
+	border-radius: inherit;
+	border-bottom-left-radius: 0;
+	border-bottom-right-radius: 0;
+}
+
 .header {
 	display: flex;
 	flex-direction: column;

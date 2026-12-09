@@ -8,6 +8,8 @@ export interface CardProps {
 	subtitle?: ReactNode;
 	children?: ReactNode;
 	footer?: ReactNode;
+	/** Edge-to-edge content above the header, e.g. a photo. */
+	media?: ReactNode;
 	/** Optional leading icon (e.g. a lucide-react glyph). */
 	icon?: ReactNode;
 	/** Visual weight of the card's surface. Defaults to "border" (previous look). */
@@ -25,6 +27,7 @@ export const Card = ({
 	subtitle,
 	children,
 	footer,
+	media,
 	icon,
 	surface = "border",
 	size = "medium",
@@ -35,6 +38,7 @@ export const Card = ({
 
 	const content = (
 		<>
+			{media && <div className={styles.media}>{media}</div>}
 			{hasHeader && (
 				<div className={classNames(styles.header, { [styles.divider]: Boolean(children) })}>
 					{icon && <div className={styles.icon}>{icon}</div>}

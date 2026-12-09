@@ -1,0 +1,43 @@
+.swirl {
+	--swirl-ink: var(--color-accent);
+	--swirl-paper: var(--color-bg);
+	// Fixed square, centred on the section: same scale everywhere, so same line weight and length.
+	// The section's overflow: hidden crops it; paths run past the box so lines reach the edges.
+	--swirl-size: clamp(40rem, 60vw, 90rem);
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	width: var(--swirl-size);
+	height: var(--swirl-size);
+	transform: translate(-50%, -50%);
+	pointer-events: none;
+	fill: none;
+	stroke-linecap: round;
+}
+
+// Drawn in once on load: pathLength={1} makes one dash the whole path.
+.ink,
+.paper {
+	stroke-dasharray: 1;
+	stroke-dashoffset: 1;
+	animation: draw 2.4s cubic-bezier(0.65, 0, 0.35, 1) 0.2s forwards;
+
+	@media (prefers-reduced-motion: reduce) {
+		animation: none;
+		stroke-dashoffset: 0;
+	}
+}
+
+.ink {
+	stroke: var(--swirl-ink);
+}
+
+.paper {
+	stroke: var(--swirl-paper);
+}
+
+@keyframes draw {
+	to {
+		stroke-dashoffset: 0;
+	}
+}

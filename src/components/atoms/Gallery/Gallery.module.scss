@@ -1,0 +1,30 @@
+@use "../../../designSystem/mediaQueries" as mq;
+
+// Each item grows in proportion to its aspect ratio (--ratio, set inline), so photos
+// in one row end up the same height and fill it. --row is the height before growing.
+.gallery {
+	--row: 11rem;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+
+	@include mq.media("md") {
+		--row: 15rem;
+		gap: 1rem;
+	}
+}
+
+.item {
+	position: relative;
+	flex: var(--ratio) 1 calc(var(--ratio) * var(--row));
+	aspect-ratio: var(--ratio);
+	// Few photos make a tall row: past this the photo is cropped (object-fit) instead.
+	max-height: 30rem;
+	overflow: hidden;
+	border-radius: 0.5rem;
+	background-color: var(--color-bg-sunken);
+}
+
+.image {
+	object-fit: cover;
+}

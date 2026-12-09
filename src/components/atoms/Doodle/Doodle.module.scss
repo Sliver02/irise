@@ -1,0 +1,12 @@
+.doodle {
+	display: inline-block;
+	flex-shrink: 0;
+	background-color: currentColor;
+	mask: var(--doodle) center / contain no-repeat;
+}
+
+// Zero specificity: a consumer's class always wins, whether it sets a width or a height
+// (with width: auto, the aspect ratio gives the other side).
+:where(.doodle) {
+	width: 3rem;
+}

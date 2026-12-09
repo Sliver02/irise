@@ -5,6 +5,7 @@ import { RouteEnum } from "@/common/routeEnum";
 import { Alert } from "@/components/atoms/Alert";
 import { Button } from "@/components/atoms/Button";
 import { Checkbox } from "@/components/atoms/Checkbox";
+import { Doodle } from "@/components/atoms/Doodle";
 import { Container } from "@/components/atoms/Grid";
 import { Input } from "@/components/atoms/Input";
 import { Link } from "@/i18n/routing";
@@ -68,6 +69,7 @@ export const Newsletter = () => {
 		<section id="newsletter" className={styles.newsletter}>
 			<Container>
 				<div className={styles.inner}>
+					<Doodle name="mail" className={styles.mark} />
 					<p className="text--eyebrow text--color-primary">{t("eyebrow")}</p>
 					<h2>{t("title")}</h2>
 					<p className={classNames(styles.description, "text--color-secondary")}>

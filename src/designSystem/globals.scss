@@ -143,6 +143,13 @@ a {
 	}
 }
 
+// Lists with a class are layout (cards, links, contacts, photos), not prose: no bullets.
+ul[class],
+ol[class] {
+	list-style: none;
+	padding: 0;
+}
+
 button {
 	cursor: pointer;
 	background-color: transparent;
